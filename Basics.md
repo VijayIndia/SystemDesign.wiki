@@ -36,4 +36,10 @@ Ex: CDN - AWS Cloud Front,Akamai<br>|Ex: Dynamic Inventory data - Serverless
 &emsp;&emsp;&emsp;&emsp;ii)Are we good to use Python or Java, as its easy to hire developers.<br>
 &emsp;&emsp;&emsp;&emsp;iii)Whether this programming language is slower than the other programming language ?If we use a slower programming language then we needed to spend a lot on cloud cost<br>
 
+# Reducing Cost :<br>
+
+&emsp;&emsp;&emsp;&emsp;i)When using AWS serverless architecture, Inorder to reduce cost, the possible options are <br>
+               &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;a)Switching to a low-cost different service provider(Ex: Google) or <br>
+               &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;b)migrating from serverless to server maintenance by us<br>
  
+
