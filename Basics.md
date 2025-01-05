@@ -1,6 +1,7 @@
-Front End Pages can be loaded in<br>
-     &emsp;&emsp;&emsp;&emsp;i)CDN (Content-Delivery Network)<br>
-    &emsp;&emsp;&emsp;&emsp;ii)Serverless - Lambda<br>
+# How does Front End Pages loads data:<br>
+
+&emsp;&emsp;&emsp;&emsp;i)CDN (Content-Delivery Network)<br>
+&emsp;&emsp;&emsp;&emsp;ii)Serverless - Lambda<br>
 
 CDN|Serverless|
 --|--|
@@ -14,7 +15,11 @@ Ex: CDN - AWS Cloud Front,Akamai<br>|Ex: Dynamic Inventory data - Serverless
          &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;i)CDN -> Static Data<br>
  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;ii)Serverless -> Dynamic Data<br>
 
-i)Local Machine or Cloud Service provider 
-ii)
-i)Server or Serverless 
+# How does DNS Server works :<br>
+&emsp;&emsp;&emsp;&emsp;User ---> Web --> DNS --> Godaddy or Aws Route 53 (DNS server)
 
+# How to Debug an issue :<br>
+
+&emsp;&emsp;&emsp;&emsp;i)Logging and Monitoring - AWS CloudWatch<br>
+&emsp;&emsp;&emsp;&emsp;ii)Observalibity & Anamoly detection(Graph) - Google Analytics,Tableau<br>
+&emsp;&emsp;&emsp;&emsp;iii)Having a backup for every service<br>
