@@ -29,3 +29,11 @@ Ex: CDN - AWS Cloud Front,Akamai<br>|Ex: Dynamic Inventory data - Serverless
 &emsp;&emsp;&emsp;&emsp;i)Fidelity<br> 
 &emsp;&emsp;&emsp;&emsp;ii)Simplicty<br> 
 &emsp;&emsp;&emsp;&emsp;iii)Cost Effectiveness<br> 
+
+# General Questions to ask :<br>
+
+&emsp;&emsp;&emsp;&emsp;i)Should we move to Microservices.<br>
+&emsp;&emsp;&emsp;&emsp;ii)Are we good to use Python or Java, as its easy to hire developers.<br>
+&emsp;&emsp;&emsp;&emsp;iii)Whether this programming language is slower than the other programming language ?If we use a slower programming language then we needed to spend a lot on cloud cost<br>
+
+ 
