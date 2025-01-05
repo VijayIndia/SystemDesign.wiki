@@ -23,3 +23,9 @@ Ex: CDN - AWS Cloud Front,Akamai<br>|Ex: Dynamic Inventory data - Serverless
 &emsp;&emsp;&emsp;&emsp;i)Logging and Monitoring - AWS CloudWatch<br>
 &emsp;&emsp;&emsp;&emsp;ii)Observalibity & Anamoly detection(Graph) - Google Analytics,Tableau<br>
 &emsp;&emsp;&emsp;&emsp;iii)Having a backup for every service<br>
+
+# What are the metrics to measure things before choosing:<br>
+
+&emsp;&emsp;&emsp;&emsp;i)Fidelity<br> 
+&emsp;&emsp;&emsp;&emsp;ii)Simplicty<br> 
+&emsp;&emsp;&emsp;&emsp;iii)Cost Effectiveness<br> 
