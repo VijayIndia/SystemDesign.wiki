@@ -12,7 +12,7 @@
 key-value stores|document stores|column stores|graph stores|Search-Based NoSQL Databases
 ---|---|---|--|--
 i)Stores like a Key-value pair(HashMap,Dictionary) and faster lookup by key|i)Stores like Json|i)Stores data in Columns instead of Rows, suited for analytical purpose<br>|i)Stores data as nodes and relationships(edges) for connected data<br>|i)Designed for full-text search and complex queries<br>
-ii)Used for Cache,Session management<br>|ii)Used where Schema(datastructure) changes frequently<br> |ii)Used for high-speed reads/writes<br>ii)Event-driven applications<br>||
+ii)Used for Cache,Session management<br>|ii)Used where Schema(datastructure) changes frequently<br> |ii)Used for high-speed reads/writes<br>ii)Event-driven applications<br>||ii)It uses inverted indexing for faster lookups<br>
 Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j|Ex: Elastic Search 
 
  Its used for the following scenarios<br> 
