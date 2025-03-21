@@ -7,7 +7,7 @@ ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support 
 
 # Load Balancers :
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Whenever a User calls GeoDNS,it will provide the nearest Public IP address of Load balancer directly.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)User calls GeoDNS(DNS),it will provide the nearest Public IP address of Load balancer directly.<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
@@ -61,6 +61,10 @@ Different architectures of Database replication<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)If none of the slave nodes are available due to failure, temporarily Master will take care of that read operation , until slave nodes are available<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d)If master node goes offline, a slave node will become next master,but there are some difficulties in achieving this as slave won't be up-to-date.<br>
+
+They can be of 2 types od Database replicas<br>
+&nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
+&nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
 
 # Caching:
 
