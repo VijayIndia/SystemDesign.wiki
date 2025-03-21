@@ -47,3 +47,8 @@ How to avoid failover and redundancy in Database:<br>
 How to make sure slave node replaces master node efficiently:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)When slave is not up-to-date, we try to recover data from failed master and update slave node<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Some other replication factors like multi-masters and circular replication will also help<br>
+
+**Caching:**<br>
+
+&nbsp;&nbsp;&nbsp;i)read-through cache - Tries to read from cache, if not read from DB and then update cache and return response<br>
+&nbsp;&nbsp;&nbsp;ii)
