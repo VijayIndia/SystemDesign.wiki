@@ -52,3 +52,7 @@ How to make sure slave node replaces master node efficiently:<br>
 
 &nbsp;&nbsp;&nbsp;i)read-through cache - Tries to read from cache, if not read from DB and then update cache and return response<br>
 &nbsp;&nbsp;&nbsp;ii)
+
+**Considerations for Cache:**<br>
+     &nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
+     &nbsp;&nbsp;&nbsp;ii)
