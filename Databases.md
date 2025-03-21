@@ -41,4 +41,9 @@ How to avoid failover and redundancy in Database:<br>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Master-Slave architecture - original(master) and copies(slaves)<br>
          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Master database will take care of write operation(insert,delete,update)<br>
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)If none of the slave nodes are available due to failure, temporarily Master will take care of that read operation , until slave nodes are available<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d)If master node goes offline, a slave node will become next master,but there are some difficulties in achieving this as slave won't be up-to-date.<br>
 
+How to make sure slave node replaces master node efficiently:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)When slave is not up-to-date, we try to recover data from failed master and update slave node<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Some other replication factors like multi-masters and circular replication will also help<br>
