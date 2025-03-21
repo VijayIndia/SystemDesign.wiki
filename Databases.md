@@ -29,3 +29,11 @@ ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
+
+How to avoid failover and redundancy in Webserver:<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Have multiple webservers<br>
+
+How to avoid failover and redundancy in Database:<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Database replication<br>
+
+**
