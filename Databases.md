@@ -40,10 +40,10 @@ ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support 
 
 **Caching:**<br>
 
-&nbsp;&nbsp;&nbsp;i)read-through cache - Tries to read from cache, if data is not present in cache then read from DB and then update cache and return response<br>
-&nbsp;&nbsp;&nbsp;ii)write-through cache - Write operation updates the cache and DB<br>
+&nbsp;&nbsp;&nbsp;i)read-through cache - Read from cache, if not present read from DB and update cache <br>
+&nbsp;&nbsp;&nbsp;ii)write-through cache - Write to both cache and DB<br>
 &nbsp;&nbsp;&nbsp;iii)write-around cache - Writes only to DB, reads will update cache only if it happens<br>
-&nbsp;&nbsp;&nbsp;iv)write-back cache - Writes to cache first, we asynchronously update DB<br>
+&nbsp;&nbsp;&nbsp;iv)write-back cache - Writes to cache first, asynchronously update to DB<br>
 
 **Considerations for Cache:**<br>
      &nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
