@@ -30,12 +30,6 @@ ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
 
-How to avoid failover and redundancy in Webserver:<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Have multiple webservers<br>
-
-How to avoid failover and redundancy in Database:<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Database replication<br>
-
 **Database Replication:** <br><br>
     Different architectures of Database replication<br>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Master-Slave architecture - original(master) and copies(slaves)<br>
@@ -44,28 +38,29 @@ How to avoid failover and redundancy in Database:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)If none of the slave nodes are available due to failure, temporarily Master will take care of that read operation , until slave nodes are available<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d)If master node goes offline, a slave node will become next master,but there are some difficulties in achieving this as slave won't be up-to-date.<br>
 
-How to make sure slave node replaces master node efficiently:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)When slave is not up-to-date, we try to recover data from failed master and update slave node<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Some other replication factors like multi-masters and circular replication will also help<br>
-
 **Caching:**<br>
 
-&nbsp;&nbsp;&nbsp;i)read-through cache - Tries to read from cache, if not read from DB and then update cache and return response<br>
-&nbsp;&nbsp;&nbsp;ii)
+&nbsp;&nbsp;&nbsp;i)read-through cache - Tries to read from cache, if data is not present in cache then read from DB and then update cache and return response<br>
+&nbsp;&nbsp;&nbsp;ii)write-through cache - Write operation updates the cache and DB<br>
+&nbsp;&nbsp;&nbsp;iii)write-around cache - Writes only to DB, reads will update cache only if it happens<br>
+&nbsp;&nbsp;&nbsp;iv)write-back cache - Writes to cache first, we asynchronously update DB<br>
 
 **Considerations for Cache:**<br>
      &nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
      &nbsp;&nbsp;&nbsp;ii)Configure TTL(Expiration policy)<br>
      &nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
+     &nbsp;&nbsp;&nbsp;iv)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm<br>
 
-Why can't we store data in Cache Permanently instead of storing in DB <br>
-     &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost
-     &nbsp;&nbsp;&nbsp;ii)
 
-i)Diff between Web server and application server <br>
-ii)Design Load balancer for Stateful application<br>
-iii)How does the redirection to Slave happens in DB<br>
-iv)How many DB replicas are required<br>
+How to avoid failover and redundancy in Webserver:<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Have multiple webservers<br>
+
+How to avoid failover and redundancy in Database:<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Database replication<br>
+
+How to make sure slave node replaces master node efficiently:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)When slave is not up-to-date, we try to recover data from failed master and update slave node<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Some other replication factors like multi-masters and circular replication will also help<br>
 
 How Memcache keeps data consistent across multiple cache servers ?<br>
  &nbsp;&nbsp;&nbsp;i)Write-Through with Invalidation Instead of Updating Cache(Asynchronous Updates) - Invalidate cache and then write in DB (so cache won't contain stale data)<br>
@@ -74,9 +69,15 @@ How Memcache keeps data consistent across multiple cache servers ?<br>
  &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)<br>
  &nbsp;&nbsp;&nbsp;v)Write <br>
 
+Why can't we store data in Cache Permanently instead of storing in DB <br>
+     &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost
+     &nbsp;&nbsp;&nbsp;ii)
 
 
-
+i)Diff between Web server and application server <br>
+ii)Design Load balancer for Stateful application<br>
+iii)How does the redirection to Slave happens in DB<br>
+iv)How many DB replicas are required<br>
 
 
 
