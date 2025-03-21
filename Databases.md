@@ -61,3 +61,19 @@ How to make sure slave node replaces master node efficiently:<br>
 Why can't we store data in Cache Permanently instead of storing in DB <br>
      &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost
      &nbsp;&nbsp;&nbsp;ii)
+
+i)Diff between Web server and application server <br>
+ii)Design Load balancer for Stateful application<br>
+iii)How does the redirection to Slave happens in DB<br>
+iv)How many DB replicas are required<br>
+
+How Memcache keeps data consistent across multiple cache servers ?<br>
+ &nbsp;&nbsp;&nbsp;i)Write-Through Cache (Asynchronous Updates)<br>
+ &nbsp;&nbsp;&nbsp;ii)Lease Mechanism (To Prevent Thundering Herd Problem)<br>
+ &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation)<br>
+ &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)
+
+
+
+
+
