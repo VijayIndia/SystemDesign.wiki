@@ -1,0 +1,26 @@
+**Relational DB:**
+
+
+**Nosql DB :**
+
+ They classify into 4 types<br> 
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)key-value stores,<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)graph stores,<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)column stores,<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)document stores<br>
+
+ Its used for the following scenarios<br> 
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)super-low latency<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Data is unstructured<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Don't have any relational data<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Store massive amount of data<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Needed only to serialize and deserialize data (JSON, XML, YAML, etc.)<br>
+
+**Vertical Scaling vs Horizontal Scaling :** <br>
+
+Vertical Scaling | Horizontal Scaling
+--|--
+i)When traffic is low|i)When traffic is high
+ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>|
+
+
