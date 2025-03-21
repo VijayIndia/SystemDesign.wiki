@@ -55,4 +55,9 @@ How to make sure slave node replaces master node efficiently:<br>
 
 **Considerations for Cache:**<br>
      &nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
+     &nbsp;&nbsp;&nbsp;ii)Configure TTL(Expiration policy)<br>
+     &nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
+
+Why can't we store data in Cache Permanently instead of storing in DB <br>
+     &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost
      &nbsp;&nbsp;&nbsp;ii)
