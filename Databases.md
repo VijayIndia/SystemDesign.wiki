@@ -5,12 +5,26 @@ Vertical Scaling | Horizontal Scaling
 i)When traffic is low|i)When traffic is high
 ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>|
 
-### Load Balancers :
+# Load Balancers :
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Users call Public IP address of Load Balancers directly.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
+
+There are 2 types of requests<br>
+&nbsp;&nbsp;&nbsp;i)Stateless requests - Every request is independent, so no needed to remember anything<br>
+&nbsp;&nbsp;&nbsp;ii)Stateful requests - We needed to remember everything related to that user.This can be achieved by maintaining Session.But that session can be maintained only in 1 Server.so Every request from User needs to be sent to the same Data server<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sessions are maintained by 2 ways<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Sticky session<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)Storing session in DB<br>
+
+Sticky Session | Storing Session in DB 
+--|--
+1 User(client) is assigned to 1 Web-server |
+Load-balancer maintains the mapping between User vs which Web-server is handling that |
+
 
 # Database :
 
