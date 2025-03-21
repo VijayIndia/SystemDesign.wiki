@@ -7,7 +7,7 @@ ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support 
 
 # Load Balancers :
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Users call Public IP address of Load Balancers directly.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Whenever a User calls GeoDNS,it will provide the nearest Public IP address of Load balancer directly.<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
