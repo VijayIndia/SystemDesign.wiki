@@ -12,7 +12,7 @@
 key-value stores|document stores|column stores|graph stores
 ---|---|---|--|
 i)Stores like a Key-value pair(HashMap,Dictionary) and faster lookup by key|i)Stores like Json|i)Stores data in Columns instead of Rows, suited for analytical purpose<br>|i)Stores data as nodes and relationships(edges) for connected data<br> 
-ii)Used for Cache,Session management<br>|ii)Used where datastructure changes frequently<br> |ii)Used for high-speed reads/writes<br>ii)Event-driven applications<br>||
+ii)Used for Cache,Session management<br>|ii)Used where Schema(datastructure) changes frequently<br> |ii)Used for high-speed reads/writes<br>ii)Event-driven applications<br>||
 Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j
 
  Its used for the following scenarios<br> 
