@@ -71,7 +71,10 @@ How Memcache keeps data consistent across multiple cache servers ?<br>
  &nbsp;&nbsp;&nbsp;i)Write-Through Cache (Asynchronous Updates)<br>
  &nbsp;&nbsp;&nbsp;ii)Lease Mechanism (To Prevent Thundering Herd Problem)<br>
  &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation)<br>
- &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)
+ &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)<br>
+ &nbsp;&nbsp;&nbsp;v)Write Invalidation Instead of Updating Cache<br>
+
+
 
 
 
