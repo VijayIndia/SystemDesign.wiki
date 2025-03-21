@@ -68,11 +68,11 @@ iii)How does the redirection to Slave happens in DB<br>
 iv)How many DB replicas are required<br>
 
 How Memcache keeps data consistent across multiple cache servers ?<br>
- &nbsp;&nbsp;&nbsp;i)Write-Through Cache (Asynchronous Updates)<br>
- &nbsp;&nbsp;&nbsp;ii)Lease Mechanism (To Prevent Thundering Herd Problem)<br>
- &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation)<br>
+ &nbsp;&nbsp;&nbsp;i)Write-Through with Invalidation Instead of Updating Cache(Asynchronous Updates) - Invalidate cache and then write in DB (so cache won't contain stale data)<br>
+ &nbsp;&nbsp;&nbsp;ii)Lease Mechanism (To Prevent Thundering Herd Problem) - When multiple threads try to update same cache miss entry,We solve this by assigning lease token to only one thread and which will prevent this problem<br>
+ &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation) - <br>
  &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)<br>
- &nbsp;&nbsp;&nbsp;v)Write Invalidation Instead of Updating Cache<br>
+ &nbsp;&nbsp;&nbsp;v)Write <br>
 
 
 
