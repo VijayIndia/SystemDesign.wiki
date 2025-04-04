@@ -47,6 +47,9 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 i)429  - Too Many requests - Used for Rate limiting <br>
 ii)301 - Redirect - Used for Url redirection<br> 
 
+**Bit lengths:** <br><br>
+md5 hash   - 128 bit<br>
+sha-1 hash - 160 bit<br> 
 
 **Time :**
 
