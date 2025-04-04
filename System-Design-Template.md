@@ -1,4 +1,4 @@
-Requirement Gathering Questions :
+**Requirement Gathering Questions :**
 
 i)Which specific module to develop in this ?<br>
 ii)Whether i needed to <br>
@@ -11,4 +11,16 @@ iv)Sketched high level overall design<br>
 v)Have decided on the Deep dive areas to focus - some interviewers might give hints of the area 'a' or 'b' <br> 
         &nbsp;&nbsp;&nbsp;a)High level design<br>
        &nbsp;&nbsp;&nbsp;b)System performance characteristics - bottlenecks and resource estimation<br>
-vi)
+vi)Please notify interviewer, If area of focus is not relevant <br>
+vii)How to handle Error cases (server failure, network loss, etc.)<br>
+viii)How do you monitor metrics and error logs, deployment<br>
+ix)How to scale up to the next curve From 1 million to 10 million<br>
+x)Any other leftover ideas,if we have more time to cover<br>
+
+
+**Time :**
+
+Step 1: Understand the problem and establish design scope: 3 - 10 minutes<br>
+Step 2: Propose high-level design and get buy-in: 10 - 15 minutes<br>
+Step 3: Design deep dive: 10 - 25 minutes<br>
+Step 4: Wrap: 3 - 5 minutes<br>
