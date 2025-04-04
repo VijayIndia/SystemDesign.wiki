@@ -28,7 +28,7 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 
 **Database Schema :**<br>
 &nbsp;&nbsp;&nbsp;i)Data partition<br>
-&nbsp;&nbsp;&nbsp;ii)Data replication - <br>
+&nbsp;&nbsp;&nbsp;ii)Data replication - Cross DC replication<br>
 &nbsp;&nbsp;&nbsp;iii)Consistency - N - replicas,W - write quorum,R - read quorum , <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)R = 1 and W = N for faster reads, <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)W = 1 and R = N for faster write, <br>
@@ -38,6 +38,9 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 **Cache Schema:**<br>
 &nbsp;&nbsp;&nbsp;i)Ready heavy application<br>
 &nbsp;&nbsp;&nbsp;ii)Write-through cache,Read-through cache, write around cache<br>
+
+**Back of Envelope Calculations:** <br>
+&nbsp;&nbsp;&nbsp;i)1 character=1byte<br>
 
 **Time :**
 
