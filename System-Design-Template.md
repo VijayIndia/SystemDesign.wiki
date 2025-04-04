@@ -21,6 +21,8 @@ x)Any other leftover ideas,if we have more time to cover<br>
 **Designing :**<br>
 &nbsp;&nbsp;&nbsp;i)Design for Single server <br>
 &nbsp;&nbsp;&nbsp;ii)Expand it to Distributed Server. Choose between CP or AP as partition tolerance means network failures which is unavoidable<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Availability - Heartbeat Mapping using Gossip protocol,<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)Consistency - Versioning,<br>
 iii)Horizontal or Vertical Scaling<br>
 iv)Rate Limiter,CDN,Load Balancers<br> 
 
