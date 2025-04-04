@@ -42,6 +42,12 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 **Back of Envelope Calculations:** <br>
 &nbsp;&nbsp;&nbsp;i)1 character=1byte<br>
 
+**Status code:** <br>
+
+i)429  - Too Many requests - Used for Rate limiting <br>
+ii)301 - Redirect - Used for Url redirection<br> 
+
+
 **Time :**
 
 Step 1: Understand the problem and establish design scope: 3 - 10 minutes<br>
