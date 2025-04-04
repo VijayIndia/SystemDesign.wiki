@@ -27,7 +27,7 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 **Database Schema :**<br>
 &nbsp;&nbsp;&nbsp;i)Data partition<br>
 &nbsp;&nbsp;&nbsp;ii)Data replication<br>
-&nbsp;&nbsp;&nbsp;iii)Consistency<br>
+&nbsp;&nbsp;&nbsp;iii)Consistency - N - replicas,W - write quorum,R - read quorum<br>
 
 **Cache Schema:**<br>
 &nbsp;&nbsp;&nbsp;i)Ready heavy application<br>
