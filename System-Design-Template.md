@@ -21,7 +21,16 @@ x)Any other leftover ideas,if we have more time to cover<br>
 **Designing :**<br>
 &nbsp;&nbsp;&nbsp;i)Design for Single server <br>
 &nbsp;&nbsp;&nbsp;ii)Expand it to Distributed Server. Choose between CP or AP as partition tolerance means network failures which is unavoidable<br>
+iii)Horizontal or Vertical Scaling<br>
+iv)Rate Limiter,CDN,Load Balancers<br> 
 
+**Database Schema :**<br>
+&nbsp;&nbsp;&nbsp;i)Data partition<br>
+&nbsp;&nbsp;&nbsp;ii)Data replication<br>
+&nbsp;&nbsp;&nbsp;iii)Consistency<br>
+
+**Cache Schema:**<br>
+&nbsp;&nbsp;&nbsp;i)Ready heavy application<br>
 
 **Time :**
 
