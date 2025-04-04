@@ -18,6 +18,11 @@ ix)How to scale up to the next curve From 1 million to 10 million<br>
 x)Any other leftover ideas,if we have more time to cover<br>
 
 
+**Designing :**<br>
+&nbsp;&nbsp;&nbsp;i)Design for Single server <br>
+&nbsp;&nbsp;&nbsp;ii)Expand it to Distributed Server. Choose between CP or AP as partition tolerance means network failures which is unavoidable<br>
+
+
 **Time :**
 
 Step 1: Understand the problem and establish design scope: 3 - 10 minutes<br>
