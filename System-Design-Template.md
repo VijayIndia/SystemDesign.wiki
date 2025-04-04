@@ -26,11 +26,15 @@ iv)Rate Limiter,CDN,Load Balancers<br>
 
 **Database Schema :**<br>
 &nbsp;&nbsp;&nbsp;i)Data partition<br>
-&nbsp;&nbsp;&nbsp;ii)Data replication<br>
-&nbsp;&nbsp;&nbsp;iii)Consistency - N - replicas,W - write quorum,R - read quorum<br>
+&nbsp;&nbsp;&nbsp;ii)Data replication - <br>
+&nbsp;&nbsp;&nbsp;iii)Consistency - N - replicas,W - write quorum,R - read quorum , <br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)R = 1 and W = N for faster reads, <br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)W = 1 and R = N for faster write, <br>
+&nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
 
 **Cache Schema:**<br>
 &nbsp;&nbsp;&nbsp;i)Ready heavy application<br>
+&nbsp;&nbsp;&nbsp;ii)Write-through cache,Read-through cache, write around cache<br>
 
 **Time :**
 
