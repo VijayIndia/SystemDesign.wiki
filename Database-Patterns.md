@@ -13,3 +13,9 @@
    i)The advantage is it doesn't require a lock on remote resources which is good for highly scalable environments.<br> 
   ii)It uses compensation instead of revert transaction, so it scales well.<br>
  iii)Its a good architectural choice when new Database Partitions are added over time<br>
+
+## Internal Working of Saga Pattern : 
+We maintain an Orchestrator and that orchestrator will take care of ()
+
+## Reference :
+https://newsletter.systemdesign.one/p/saga-design-pattern
