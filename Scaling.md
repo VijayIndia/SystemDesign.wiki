@@ -1,6 +1,13 @@
-Database and Cache are Stateful services, whereas application can follow the following strategies<br>
 
-Scaling strategies|Advantages|Disadvantages
---|--|--
-Stateless Service |i)Maintain session in a distributed session storage.<br>ii)As its stateless(no sticky sessions), we can easily auto-scale<br>|
-Auto-scaling|i)Reduces latency,<br>ii)Node failures<br>
+Stateful Services:
+
+Type|Scaling strategies|Advantages|Disadvantages
+--|--|--|--
+Application|Stateless Service |i)Maintain session in a distributed session storage.<br>ii)As its stateless(no sticky sessions), we can easily auto-scale<br>|
+Application|Auto-scaling|i)Reduces latency,<br>ii)Node failures<br>
+
+Stateless Services:
+
+Type|Scaling strategies|Advantages|Disadvantages
+--|--|--|--
+DB or Cache |Stateless Service|
