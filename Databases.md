@@ -1,10 +1,3 @@
-# Vertical Scaling vs Horizontal Scaling :
-
-Vertical Scaling | Horizontal Scaling
---|--
-i)When traffic is low|i)When traffic is high
-ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>|
-
 # Database :
 
 ### Relational DB:
