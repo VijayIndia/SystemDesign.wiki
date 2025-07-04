@@ -1,8 +1,10 @@
 # Scaling Types:<br>
 
-i)Horizontal Scaling - Increasing Pods count<br>
-ii)Vertical Scaling  - Increasing Hardware resources<br>
-iii)Hybrid Scaling(Diagonal Scaling) - Increasing both Pods count and Hardware resources<br>
+Data|Horizontal Scaling|Vertical Scaling|Hybrid Scaling(Diagonal Scaling)
+---|---|---|--
+Traffic type| High|Low|--
+When traffic increases| Increasing pods count<br>| Increasing Hardware resources<br>|Increasing both Pods count and Hardware resources
+Disadvantages||i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>||
 
 # Load Balancer:<br>
 
