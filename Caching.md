@@ -21,3 +21,7 @@ write-back cache ||Writes to cache first, asynchronously update to DB|
  &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation) - <br>
  &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)<br>
  &nbsp;&nbsp;&nbsp;v)Write <br>
+
+5)Why can't we store data in Cache Permanently instead of storing in DB <br>
+     &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost<br>
+     &nbsp;&nbsp;&nbsp;ii)<br>
