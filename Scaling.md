@@ -31,3 +31,8 @@ Canary Deployment | Gradual deployment 5->10->15->..->100
 **Availability:**
 
 i)'Erlang' language uses Hot loads (similar to Intellij Hot-swaps),where when a code change is done,we don't require any restart<br>
+
+# Retry Mechanism:
+
+i)Thundering Herd Problem - Too many requests which are sent for retry are awakend at the same time.To avoid this problem we use Exponential backoff algorithm , so every request sent for retry will be invoked at a different interval.<br>
+ii)
