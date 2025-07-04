@@ -1,3 +1,9 @@
+# Factors to decide the Caching Strategy:
+
+  i)data type, 
+ ii)size, and 
+iii)access patterns.
+
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
 Cache Aside strategy |Read-heavy|Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
