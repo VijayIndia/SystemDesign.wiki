@@ -5,23 +5,13 @@ ii)Vertical Scaling  - Increasing Hardware resources<br>
 iii)Hybrid Scaling(Diagonal Scaling) - Increasing both Pods count and Hardware resources<br>
 
 # Load Balancer:<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)User calls GeoDNS(DNS),it will provide the nearest Public IP address of Load balancer directly.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
+
 <img src=https://github.com/user-attachments/assets/35f97fb4-c3a0-4705-9345-39049043d468 width="1000" height="500">
-
-# Best Practices with Scaling 
-
-**Stateful Services:**
-
-Type|Scaling strategies|Advantages|Disadvantages
---|--|--|--
-Application|Stateless Service |i)Maintain session in a distributed session storage.<br>ii)As its stateless(no sticky sessions), we can easily auto-scale<br>|
-Application|Auto-scaling|i)Reduces latency,<br>ii)Node failures<br>
-
-**Stateless Services:**
-
-Type|Scaling strategies|Advantages|Disadvantages
---|--|--|--
-DB or Cache |Stateless Service|
-
 
 # Deployment Types:
 
