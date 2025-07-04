@@ -1,3 +1,11 @@
+# Scaling Types:<br>
+
+i)Horizontal Scaling - Increasing Pods count<br>
+ii)Vertical Scaling  - Increasing Hardware resources<br>
+iii)Hybrid Scaling(Diagonal Scaling) - Increasing both Pods count and Hardware resources<br>
+
+# Best Practices with Scaling 
+
 **Stateful Services:**
 
 Type|Scaling strategies|Advantages|Disadvantages
@@ -12,7 +20,7 @@ Type|Scaling strategies|Advantages|Disadvantages
 DB or Cache |Stateless Service|
 
 
-**Deployment Types:**
+# Deployment Types:
 
 Deployment Types|Usage
 --|--
