@@ -1,8 +1,19 @@
+# When is Caching required:
+ When data is read frequently but not modified frequently.
+
 # Factors to decide the Caching Strategy:
 
-  i)data type, 
- ii)size, and 
-iii)access patterns.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)data type,<br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)size, and <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)access patterns.<br>
+
+# What all things to be decided when adding a cache: 
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Cache Strategy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Expiration policy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm
+
+
 
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
@@ -15,10 +26,7 @@ write-back cache ||Writes to cache first, asynchronously update to DB|
 
 ## Considerations for Cache:
 
-&nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
-&nbsp;&nbsp;&nbsp;ii)Configure TTL(Expiration policy)<br>
 &nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
-&nbsp;&nbsp;&nbsp;iv)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm<br>
 
 ## Q & A:
 4)How Memcache keeps data consistent across multiple cache servers ?<br>
