@@ -4,6 +4,9 @@ i)Horizontal Scaling - Increasing Pods count<br>
 ii)Vertical Scaling  - Increasing Hardware resources<br>
 iii)Hybrid Scaling(Diagonal Scaling) - Increasing both Pods count and Hardware resources<br>
 
+# Load Balancer:<br>
+<img src=https://github.com/user-attachments/assets/35f97fb4-c3a0-4705-9345-39049043d468 width="1000" height="500">
+
 # Best Practices with Scaling 
 
 **Stateful Services:**
