@@ -5,27 +5,6 @@ Vertical Scaling | Horizontal Scaling
 i)When traffic is low|i)When traffic is high
 ii)Disadvantages :<br><br> i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>|
 
-# Load Balancers :
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)User calls GeoDNS(DNS),it will provide the nearest Public IP address of Load balancer directly.<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Web servers internally uses Private IP's. Load balancer will invoke these private Ips <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Load Balancer uses Webserver pool to choose the webserver to send the data<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
-
-There are 2 types of requests<br>
-&nbsp;&nbsp;&nbsp;i)Stateless requests - Every request is independent, so no needed to remember anything<br>
-&nbsp;&nbsp;&nbsp;ii)Stateful requests - We needed to remember everything related to that user.This can be achieved by maintaining Session.But that session can be maintained only in 1 Server.so Every request from User needs to be sent to the same Data server<br>
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sessions are maintained by 2 ways<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Sticky session<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)Storing session in DB<br>
-
-Sticky Session | Storing Session in DB 
---|--
-1 User(client) is assigned to 1 Web-server |
-Load-balancer maintains the mapping between User vs which Web-server is handling that |
-
-
 # Database :
 
 ### Relational DB:
@@ -65,20 +44,6 @@ Different architectures of Database replication<br>
 They can be of 2 types od Database replicas<br>
 &nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
 &nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
-
-# Caching:
-
-&nbsp;&nbsp;&nbsp;i)read-through cache - Read from cache, if not present read from DB and update cache <br>
-&nbsp;&nbsp;&nbsp;ii)write-through cache - Write to both cache and DB<br>
-&nbsp;&nbsp;&nbsp;iii)write-around cache - Writes only to DB, reads will update cache only if it happens<br>
-&nbsp;&nbsp;&nbsp;iv)write-back cache - Writes to cache first, asynchronously update to DB<br>
-
-## Considerations for Cache:
-
-&nbsp;&nbsp;&nbsp;i)When data is read frequently,but not modified frequently<br>
-&nbsp;&nbsp;&nbsp;ii)Configure TTL(Expiration policy)<br>
-&nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
-&nbsp;&nbsp;&nbsp;iv)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm<br>
 
 # Q & A:
 
