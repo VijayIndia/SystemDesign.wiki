@@ -40,9 +40,6 @@ They can be of 2 types od Database replicas<br>
 
 # Q & A:
 
-1)How to avoid failover and redundancy in Webserver:<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Have multiple webservers<br>
-
 2)How to avoid failover and redundancy in Database:<br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Database replication<br>
 
@@ -50,20 +47,6 @@ They can be of 2 types od Database replicas<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)When slave is not up-to-date, we try to recover data from failed master and update slave node<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Some other replication factors like multi-masters and circular replication will also help<br>
 
-4)How Memcache keeps data consistent across multiple cache servers ?<br>
- &nbsp;&nbsp;&nbsp;i)Write-Through with Invalidation Instead of Updating Cache(Asynchronous Updates) - Invalidate cache and then write in DB (so cache won't contain stale data)<br>
- &nbsp;&nbsp;&nbsp;ii)Lease Mechanism (To Prevent Thundering Herd Problem) - When multiple threads try to update same cache miss entry,We solve this by assigning lease token to only one thread and which will prevent this problem<br>
- &nbsp;&nbsp;&nbsp;iii)Failure Handling (Graceful Degradation) - <br>
- &nbsp;&nbsp;&nbsp;iv)Atomic Read-Modify-Write Using Compare-And-Swap (CAS)<br>
- &nbsp;&nbsp;&nbsp;v)Write <br>
-
-5)Why can't we store data in Cache Permanently instead of storing in DB <br>
-     &nbsp;&nbsp;&nbsp;i)Its a volatile memory, if we restart, data will be lost<br>
-     &nbsp;&nbsp;&nbsp;ii)<br>
-
-
-6)Diff between Web server and application server <br>
-7)Design Load balancer for Stateful application<br>
 8)How does the redirection to Slave happens in DB<br>
 9)How many DB replicas are required<br>
 
