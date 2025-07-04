@@ -31,3 +31,11 @@ i)'Erlang' language uses Hot loads (similar to Intellij Hot-swaps),where when a 
 
 i)Thundering Herd Problem - Too many requests which are sent for retry are awakend at the same time.To avoid this problem we use Exponential backoff algorithm , so every request sent for retry will be invoked at a different interval.<br>
 ii)
+
+# Q & A:
+
+1)How to avoid failover and redundancy in Webserver:
+      i)Have multiple webservers
+6)Diff between Web server and application server <br>
+7)Design Load balancer for Stateful application<br>
+
