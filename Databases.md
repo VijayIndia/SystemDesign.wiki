@@ -30,10 +30,13 @@ Different architectures of Database replication<br>
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Master-Slave architecture - original(master) and copies(slaves)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Master database will take care of write operation(insert,delete,update)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)If none of the slave nodes are available due to failure, temporarily Master will take care of that read operation , until slave nodes are available<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;d)If master node goes offline, a slave node will become next master,but there are some difficulties in achieving this as slave won't be up-to-date.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
+
+Scenarios|Master DB | Slave DB
+--|--|--
+Main Operation|Write|Read
+Offline|SlaveDB will act as Master DB temporarily,but there are some difficulties in achieving this as slave won't be up-to-date|If none exist,Master DB will act as a Slave DB temporarily
+
 
 They can be of 2 types od Database replicas<br>
 &nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
