@@ -18,3 +18,8 @@ Deployment Types|Usage
 --|--
 Blue-green Deployment | Have 2 different envs,<br> &nbsp;&nbsp;&nbsp;i)Blue env is stable,<br> &nbsp;&nbsp;&nbsp;ii)Green env is new version to be deployed<br> Blue and Green env will have equal number of pods, when green is succesfull we will have 100% traffic switch<br>
 Canary Deployment | Gradual deployment 5->10->15->..->100
+
+
+**Availability:**
+
+i)'Erlang' language uses Hot loads (similar to Intellij Hot-swaps),where when a code change is done,we don't require any restart<br>
