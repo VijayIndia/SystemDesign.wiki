@@ -35,7 +35,7 @@ Different architectures of Database replication<br>
 Scenarios|Master DB | Slave DB
 --|--|--
 Main Operation|Write|Read
-Offline|SlaveDB will act as Master DB temporarily,but there are some difficulties in achieving this as slave won't be up-to-date|If none exist,Master DB will act as a Slave DB temporarily
+Offline|SlaveDB will act as Master DB temporarily,but there are some difficulties in achieving this as slave won't be up-to-date|If none exist,Master DB will act as a Slave DB temporarily or else an health Slave DB will take care of read operation<br>
 
 
 They can be of 2 types od Database replicas<br>
