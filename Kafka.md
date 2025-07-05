@@ -1,4 +1,7 @@
-**Security :**
+# What is Kafka :
+It stores msg in memory and serves asynchronous communication<br>
+
+# Security :
  
 It uses mTlS (Mutual TLS) which is a two-way authentication.<br> 
 It uses Keystore to prove client identity to broker.(As it contains privateKey)<br>
