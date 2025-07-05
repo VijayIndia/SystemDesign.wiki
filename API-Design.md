@@ -1,29 +1,9 @@
-Idempotent API:
-  Inorder to avoid 
+# Stateful vs Stateless request :
 
-
-There are 2 types of requests<br>
-&nbsp;&nbsp;&nbsp;i)Stateless requests - Every request is independent, so no needed to remember anything<br>
-&nbsp;&nbsp;&nbsp;ii)Stateful requests - We needed to remember everything related to that user.This can be achieved by maintaining Session.But that session can be maintained only in 1 Server.so Every request from User needs to be sent to the same Data server<br>
-<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sessions are maintained by 2 ways<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)Sticky session<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)Storing session in DB<br>
-
-Sticky Session | Storing Session in DB 
---|--
-1 User(client) is assigned to 1 Web-server |
-Load-balancer maintains the mapping between User vs which Web-server is handling that |
-
-**Stateful Services:**
-
-Type|Scaling strategies|Advantages|Disadvantages
---|--|--|--
-Application|Stateless Service |i)Maintain session in a distributed session storage.<br>ii)As its stateless(no sticky sessions), we can easily auto-scale<br>|
-Application|Auto-scaling|i)Reduces latency,<br>ii)Node failures<br>
-
-**Stateless Services:**
-
-Type|Scaling strategies|Advantages|Disadvantages
---|--|--|--
-DB or Cache |Stateless Service|
+Scenario|Stateful Request|Stateless Request
+--|--|--
+What is ?|Every request is dependent on previous requests|Every request is independent (idempotent)<br>
+is Session Required ?|i)Session is required<br> ii)Load balancer maintains sticky session which will redirect a sessions request to same pod<br>|Session is not required<br>
+Advantage|Same request goes to same machine, so authentication is faster|Authentication requires a network call<br>As we can auto-scale easily ,we can have reduced latency<br>
+Disadvantage|i)Can't scale as needed<br>ii)Overhead on Load balancer as LB maintains mapping between User vs which Web-server is handling that<br>|Can be auto-scaled based on need<br>
+Can be converted to other format | Session can be moved to a distributed Persistent Layer(cache/DB)<br>Stateful can be converted to Stateless by retrieving the session from persistent layer<br>| - 
