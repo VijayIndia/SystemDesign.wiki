@@ -35,6 +35,7 @@ ii)
 # Best Practices :
 
 i) For highly available systems we try to achieve 99.999% (atleast 99 to 100 %) <br>
+ii) Needed to be prepared for QPS, peak QPS, storage, cache, number of server <br>
 
 # Q & A:
 
