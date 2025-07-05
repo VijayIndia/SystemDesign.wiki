@@ -1,5 +1,6 @@
 **Requirement Gathering Questions :**
 
+i)Is it a mobile app or web app ?<br>
 i)Which specific module to develop in this ?<br>
 ii)Whether i needed to <br>
        &nbsp;&nbsp;&nbsp;a)Design API,Database Schemas<br>
