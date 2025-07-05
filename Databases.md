@@ -1,9 +1,34 @@
-# Database :
+# Relational DB:
 
-### Relational DB:
+## Database Replication:<br>
+
+Different architectures of Database replication<br>
 
 
-### Nosql DB:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Master-Slave architecture - original(master) and copies(slaves)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
+
+Scenarios|Master DB | Slave DB
+--|--|--
+Main Operation|Write|Read
+Offline|SlaveDB will act as Master DB temporarily,but there are some difficulties in achieving this as slave won't be up-to-date|If none exist,Master DB will act as a Slave DB temporarily or else an health Slave DB will take care of read operation<br>
+
+
+They can be of 2 types od Database replicas<br>
+&nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
+&nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
+
+## Database Scaling : 
+
+Horizontal Scaling | Vertical Scaling
+--|--
+Its adding multiple servers and its called as `Sharding` <br>|Adding more Hardware to a single machine<br>
+Its comparitively cheaper<br>|Its expensive<br>
+All shards contain same schema, but actual data is unique to that shard<br>|Schema and data is present only in 1 place<br>
+Consistent Hashing is used to fetch record from correct shard<br>|Data is stored in a different place<br>
+Lot of disadvantages with shard due to which hashing to use like <br> i)Resharding data - Too much data in same shard<br>ii)Celebrity problem - Same users data is too much<br>|
+
+# Nosql DB:
 
  They classify into 4 types<br> 
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)key-value stores,<br>
@@ -24,31 +49,6 @@ Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Store massive amount of data<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Needed only to serialize and deserialize data (JSON, XML, YAML, etc.)<br>
 
-# Database Replication:<br>
-
-Different architectures of Database replication<br>
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Master-Slave architecture - original(master) and copies(slaves)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)As in most applications "Number of reads > Number of writes", so number of slaves are more in number<br>
-
-Scenarios|Master DB | Slave DB
---|--|--
-Main Operation|Write|Read
-Offline|SlaveDB will act as Master DB temporarily,but there are some difficulties in achieving this as slave won't be up-to-date|If none exist,Master DB will act as a Slave DB temporarily or else an health Slave DB will take care of read operation<br>
-
-
-They can be of 2 types od Database replicas<br>
-&nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
-&nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
-
-# Database Scaling : 
-
-Horizontal Scaling | Vertical Scaling
---|--
-Its adding multiple servers and its called as Sharding<br>|Adding more Hardware to a single machine<br>
-Its comparitively cheaper<br>|Its expensive<br>
-All shards contain same schema, but actual data is unique to that shard<br>|Schema and data is present only in 1 place<br>
 
 # SAGA pattern :
 
