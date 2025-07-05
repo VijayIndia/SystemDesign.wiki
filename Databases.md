@@ -24,7 +24,7 @@ Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Store massive amount of data<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Needed only to serialize and deserialize data (JSON, XML, YAML, etc.)<br>
 
-### Database Replication:<br>
+# Database Replication:<br>
 
 Different architectures of Database replication<br>
 
@@ -41,6 +41,14 @@ Offline|SlaveDB will act as Master DB temporarily,but there are some difficultie
 They can be of 2 types od Database replicas<br>
 &nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
 &nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
+
+# Database Scaling : 
+
+Horizontal Scaling | Vertical Scaling
+--|--
+Its adding multiple servers and its called as Sharding<br>|Adding more Hardware to a single machine<br>
+Its comparitively cheaper<br>|Its expensive<br>
+All shards contain same schema, but actual data is unique to that shard<br>|Schema and data is present only in 1 place<br>
 
 # SAGA pattern :
 
