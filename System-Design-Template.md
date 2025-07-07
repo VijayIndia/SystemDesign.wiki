@@ -1,14 +1,17 @@
 # Functional Requirements:
 
-  &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;iv)Will design required in Distributed Env ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;vi)Business case question about functionality ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;i)Business case question about functionality ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)How long does the data needed to be stored ?<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;iii)Encoding required in Data Exchange<br>
+
 
 # Non-Functional Requirements:
-  &nbsp;&nbsp;&nbsp;&nbsp;iii)CAP theorem ?  we needed to decide Availability or consistency <br>
-
+  &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;iii)Will design required in Distributed Env ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;iv)CAP theorem ?  we needed to decide Availability or consistency <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression<br>
 
 
 **Requirement Gathering Questions :**
