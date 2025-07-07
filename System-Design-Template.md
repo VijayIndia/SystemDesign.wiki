@@ -2,7 +2,7 @@
 
   &nbsp;&nbsp;&nbsp;&nbsp;i)Business case question about functionality ?<br>
   &nbsp;&nbsp;&nbsp;&nbsp;ii)How long does the data needed to be stored ?<br>
- &nbsp;&nbsp;&nbsp;&nbsp;iii)Encoding required in Data Exchange<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;iii)is Encoding required in Http api Data Exchange<br>
 
 
 # Non-Functional Requirements:
