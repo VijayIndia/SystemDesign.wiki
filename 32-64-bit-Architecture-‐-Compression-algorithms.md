@@ -34,6 +34,17 @@ Encoding | Example
 --|--
 base32 | Grouping binary digits by 5 digits (i.e 2^5 = 32)
 base64 | Grouping binary digits by 6 digits (i.e 2^6 = 64)
+
 # Compression Apis:
 
+ &nbsp;&nbsp;&nbsp;&nbsp;They have 2 parameters<br> 
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Compression ratio<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Speed<br>
+ 
+Compression api for Microservice/DB:<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Lz4 - Faster DeCompression algorithms & moderate Compression ratio<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Zstd - Highly Configurable compression ratio & it has internal dictionary , where it stores pre-computed compression examples<br>
+
+Compression api for Kafka:<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)
 
