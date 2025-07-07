@@ -16,6 +16,21 @@ Serialization/Deserialization |Faster for Serialization/Deserialization| Slower 
 Schema |It has code generated for schema | Schema is present in Json 
 gRPC support | Native gRPC support | no native gRPC support
 
+# Encoding formats :
+
+**Problem Statement :** <br>
+     &nbsp;&nbsp;&nbsp;&nbsp;In a email , When a pdf is sent over the network, when receiver opens the file, file will be corrupted.<br>
+**Actual Problem Details:** <br>
+     &nbsp;&nbsp;&nbsp;&nbsp;i)Along with String contents(User message), if we send a pdf in a msg<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;ii)pdf will be converted to binary digits(Pdf binary digits) and send it along the original string<br> 
+     &nbsp;&nbsp;&nbsp;&nbsp;iii)At receiver end , original string and binary digits are present, now it doesn't know which is string and binary and considers binary also as a string<br>
+     &nbsp;&nbsp;&nbsp;&nbsp;iv)But the binary present is not regular binary, its pdf binary, so we can't translate directly to string <br>
+     &nbsp;&nbsp;&nbsp;&nbsp;v)Pdf binary which might represent null or some other full characters, can't be translated directly will be mis-interpreted and receiver end will consider that pdf file as corrupted<br>
+
+Encoding | Example
+--|--
+base32 |
+base64 |
 # Compression Apis:
 
 
