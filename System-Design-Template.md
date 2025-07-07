@@ -1,3 +1,16 @@
+# Functional Requirements:
+
+  &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;iv)Will design required in Distributed Env ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;vi)Business case question about functionality ?<br>
+
+# Non-Functional Requirements:
+  &nbsp;&nbsp;&nbsp;&nbsp;iii)CAP theorem ?  we needed to decide Availability or consistency <br>
+
+
+
 **Requirement Gathering Questions :**
 
 i)Is it a mobile app or web app ?<br>
