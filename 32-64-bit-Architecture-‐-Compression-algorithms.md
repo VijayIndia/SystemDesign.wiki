@@ -28,7 +28,7 @@ gRPC support | Native gRPC support | no native gRPC support
      &nbsp;&nbsp;&nbsp;&nbsp;v)Pdf binary which might represent null or some other (0x111111)full characters, can't be translated directly will be mis-interpreted and receiver end will consider that pdf file as corrupted<br>
 
 **Resolution:**<br>
-    Encoding the pdf binary data to string before sending over network, will help to avoid this problem. we will decode at the receiver end from string to pdf binary data before using it back.<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;Encoding the pdf binary data to string before sending over network, will help to avoid this problem. we will decode at the receiver end from string to pdf binary data before using it back.<br>
 
 Encoding | Example
 --|--
