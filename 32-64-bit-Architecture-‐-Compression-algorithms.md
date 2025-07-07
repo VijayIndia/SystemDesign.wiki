@@ -11,7 +11,11 @@ Architecture |Details
 
 Details|Protobuf | Avro
 --|--|--
-Application|Best suited for Microservices|Best suited for Kafka pipelines
+Application|Best suited for Microservices with high frequency service calls|Best suited for Kafka pipelines
 Serialization/Deserialization |Faster for Serialization/Deserialization| Slower for Serialization/Deserialization
 Schema |It has code generated for schema | Schema is present in Json 
 gRPC support | Native gRPC support | no native gRPC support
+
+# Compression Apis:
+
+
