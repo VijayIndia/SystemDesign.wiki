@@ -1,27 +1,26 @@
 # Functional Requirements:
 
   &nbsp;&nbsp;&nbsp;&nbsp;i)Business case question about functionality ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ii)How long does the data needed to be stored ?<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)How long does the data needed to be stored (Back of Envelope)?<br>
  &nbsp;&nbsp;&nbsp;&nbsp;iii)is Encoding required in Http api Data Exchange<br>
 
 
 # Non-Functional Requirements:
   &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?(HLD)<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?(Back of Envelope)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;iii)Will design required in Distributed Env ?(HLD)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;iv)CAP theorem ?  we needed to decide Availability or consistency ?(HLD)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression ?(HLD)<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;vii)How long we are gonna store data (Back of Envelope)?<br>
   &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario (API design)?<br>
 
 
 # Back of Envelope : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;i)Read or Write heavy<br>
-&nbsp;&nbsp;&nbsp;&nbsp;ii)Read Write ratio (10:1)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;iii)Read operations per second<br>
-&nbsp;&nbsp;&nbsp;&nbsp;iii)Write operaions per second<br>
-&nbsp;&nbsp;&nbsp;&nbsp;iii)Figure out whether we needed to store Text only or Media <br>
+**I/P:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)DAU(Daily Active Users)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)Figure out whether we needed to store Text only or Media <br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)Read to Write ratio (10:1) to decide Read or Write heavy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iv)How long does the data needed to be stored<br>
 
 ### Text Only Capacity calculation : 
 
@@ -35,6 +34,15 @@ Ascii Characters count| Memory
 1 Trillion |1 TB
 1 Quadrillion |1 PB
 
+**O/P:**<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;i)QPS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)Peek QPS=Approximately 2*QPS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Read operations per second<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)Write operaions per second<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)storage<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iv)cache<br>
+&nbsp;&nbsp;&nbsp;&nbsp;v)number of servers<br>
 
 # Further Optimizations:
 
