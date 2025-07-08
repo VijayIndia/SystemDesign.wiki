@@ -13,6 +13,19 @@
   &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario ?<br>
   &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression<br>
 
+# Back of Envelope : 
+
+How long we are gonna store data ?
+
+&nbsp;&nbsp;&nbsp;&nbsp;i)Read or Write heavy<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)Read Write ratio (10:1)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)Read operations per second<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)Write operaions per second<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)<br>
+
+
+
+
 
 **Requirement Gathering Questions :**
 
