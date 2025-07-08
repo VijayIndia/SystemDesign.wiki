@@ -6,24 +6,24 @@
 
 
 # Non-Functional Requirements:
-  &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;iii)Will design required in Distributed Env ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;iv)CAP theorem ?  we needed to decide Availability or consistency <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario ?<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;i)Client side or Server side implementation required ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;ii)What is the scale of the system ? Traffic volume ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;iii)Will design required in Distributed Env ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;iv)CAP theorem ?  we needed to decide Availability or consistency ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression ?(HLD)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;vii)How long we are gonna store data (Back of Envelope)?
+  &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario (API design)?<br>
+
 
 # Back of Envelope : 
-
-How long we are gonna store data ?
 
 &nbsp;&nbsp;&nbsp;&nbsp;i)Read or Write heavy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii)Read Write ratio (10:1)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;iii)Read operations per second<br>
 &nbsp;&nbsp;&nbsp;&nbsp;iii)Write operaions per second<br>
-&nbsp;&nbsp;&nbsp;&nbsp;iii)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)Figure out whether we needed to store Text only or Media <br>
 
-### Capacity calculation : 
+### Text Only Capacity calculation : 
 
 1 Ascii character = 1 Byte 
 
@@ -34,6 +34,7 @@ Ascii Characters count| Memory
 1 Billion |1 GB
 1 Trillion |1 TB
 1 Quadrillion |1 PB
+
 
 # Further Optimizations:
 
