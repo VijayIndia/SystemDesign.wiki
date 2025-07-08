@@ -17,7 +17,7 @@
 # Back of Envelope : 
 
 **I/P:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;i)DAU(Daily Active Users)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Total Active Users<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii)Figure out whether we needed to store Text only or Media <br>
 &nbsp;&nbsp;&nbsp;&nbsp;iii)Read to Write ratio (10:1) to decide Read or Write heavy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;iv)How long does the data needed to be stored<br>
@@ -36,11 +36,12 @@ Ascii Characters count| Memory
 
 **O/P:**<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;i)QPS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Daily Active Users(DAU) = x% of Total Active Users<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)QPS = DAU * Data Usage/per second<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii)Peek QPS=Approximately 2*QPS<br>
 &nbsp;&nbsp;&nbsp;&nbsp;i)Read operations per second<br>
 &nbsp;&nbsp;&nbsp;&nbsp;ii)Write operaions per second<br>
-&nbsp;&nbsp;&nbsp;&nbsp;iii)storage<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)storage = Duration of data to be stored * QPS <br>
 &nbsp;&nbsp;&nbsp;&nbsp;iv)cache<br>
 &nbsp;&nbsp;&nbsp;&nbsp;v)number of servers<br>
 
