@@ -11,7 +11,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;iii)Will design required in Distributed Env ?(HLD)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;iv)CAP theorem ?  we needed to decide Availability or consistency ?(HLD)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;vi)is Encryption required and Compression ?(HLD)<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;vii)How long we are gonna store data (Back of Envelope)?
+  &nbsp;&nbsp;&nbsp;&nbsp;vii)How long we are gonna store data (Back of Envelope)?<br>
   &nbsp;&nbsp;&nbsp;&nbsp;v)How to handle Error Scenario (API design)?<br>
 
 
