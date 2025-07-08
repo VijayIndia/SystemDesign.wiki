@@ -90,13 +90,6 @@ iv)Rate Limiter,CDN,Load Balancers<br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios<br>
 &nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
 
-**Cache Schema:**<br>
-&nbsp;&nbsp;&nbsp;i)Ready heavy application<br>
-&nbsp;&nbsp;&nbsp;ii)Write-through cache,Read-through cache, write around cache<br>
-
-**Back of Envelope Calculations:** <br>
-&nbsp;&nbsp;&nbsp;i)1 character=1byte<br>
-
 **Status code:** <br>
 
 i)429  - Too Many requests - Used for Rate limiting <br>
