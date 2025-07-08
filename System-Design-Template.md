@@ -23,8 +23,21 @@ How long we are gonna store data ?
 &nbsp;&nbsp;&nbsp;&nbsp;iii)Write operaions per second<br>
 &nbsp;&nbsp;&nbsp;&nbsp;iii)<br>
 
+### Capacity calculation : 
 
+1 Ascii character = 1 Byte 
 
+Ascii Characters count| Memory 
+--|--
+1 Thousand |1 KB
+1 Million |1 MB
+1 Billion |1 GB
+1 Trillion |1 TB
+1 Quadrillion |1 PB
+
+# Further Optimizations:
+
+&nbsp;&nbsp;&nbsp;&nbsp;i) Compressing the data storage<br>
 
 
 **Requirement Gathering Questions :**
@@ -90,14 +103,3 @@ Step 2: Propose high-level design and get buy-in: 10 - 15 minutes<br>
 Step 3: Design deep dive: 10 - 25 minutes<br>
 Step 4: Wrap: 3 - 5 minutes<br>
 
-# Capacity calculation : 
-
-1 Ascii character = 1 Byte 
-
-Ascii Characters count| Memory 
---|--
-1 Thousand |1 KB
-1 Million |1 MB
-1 Billion |1 GB
-1 Trillion |1 TB
-1 Quadrillion |1 PB
