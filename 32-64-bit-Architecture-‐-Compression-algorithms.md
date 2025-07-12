@@ -16,7 +16,16 @@ Serialization/Deserialization |Faster for Serialization/Deserialization| Slower 
 Schema |It has code generated for schema | Schema is present in Json 
 gRPC support | Native gRPC support | no native gRPC support
 
-# Text Encoding formats :
+# Encoding formats :
+&nbsp;&nbsp;&nbsp;&nbsp;Converting from one format to other is called 'encoding'<br>
+
+Types of Encoding|From format to format| Encoding type
+--|--|--
+Text Encoding|Converting Binary to Text|Base64
+Character Encoding|Mapping a number to a character|Ascii,UTF-8
+Video Encoding|Converting from MP3 to Mp4 or other formats|AV1
+
+# Need for Text Encoding :
 
 **Problem Statement :** <br>
      &nbsp;&nbsp;&nbsp;&nbsp;In a email , When a pdf is sent over the network, when receiver opens the file, file will be corrupted.<br>
@@ -35,7 +44,7 @@ Encoding | Example
 base32 | Grouping binary digits by 5 digits (i.e 2^5 = 32)
 base64 | Grouping binary digits by 6 digits (i.e 2^6 = 64)
 
-# Video Encoding formats :
+# Need for Video Encoding formats :
 
 Purpose of video Encoding is entirely different from Text Encoding.<br>
       Video Encoding main purpose is to compress and reduce the size of video.Also inorder to switch between various formats.<br>
@@ -56,3 +65,7 @@ Compression api for Microservice/DB/Kafka:<br>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)MD5<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)SHA algorithm<br> 
 
+# Encryption Algorithm:
+
+i)AES algorithm<br>
+ii)
