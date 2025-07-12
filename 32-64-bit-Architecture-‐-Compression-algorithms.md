@@ -46,10 +46,13 @@ Purpose of video Encoding is entirely different from Text Encoding.<br>
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Compression ratio<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Speed<br>
  
-Compression api for Microservice/DB:<br>
+Compression api for Microservice/DB/Kafka:<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Lz4 - Faster DeCompression algorithms & moderate Compression ratio<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Zstd - Highly Configurable compression ratio & it has internal dictionary , where it stores pre-computed compression examples<br>
 
-Compression api for Kafka:<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)
+
+# Hashing Algorithm: 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is only used for file transmitted over network is received correctly.We also send Hashing value from sender size.Sample Hashing algorithms<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)MD5<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)SHA algorithm<br> 
 
