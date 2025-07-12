@@ -16,7 +16,7 @@ Serialization/Deserialization |Faster for Serialization/Deserialization| Slower 
 Schema |It has code generated for schema | Schema is present in Json 
 gRPC support | Native gRPC support | no native gRPC support
 
-# Encoding formats :
+# Text Encoding formats :
 
 **Problem Statement :** <br>
      &nbsp;&nbsp;&nbsp;&nbsp;In a email , When a pdf is sent over the network, when receiver opens the file, file will be corrupted.<br>
@@ -34,6 +34,11 @@ Encoding | Example
 --|--
 base32 | Grouping binary digits by 5 digits (i.e 2^5 = 32)
 base64 | Grouping binary digits by 6 digits (i.e 2^6 = 64)
+
+# Video Encoding formats :
+
+Purpose of video Encoding is entirely different from Text Encoding.<br>
+      Video Encoding main purpose is to compress and reduce the size of video.Also inorder to switch between various formats.<br>
 
 # Compression Apis:
 
