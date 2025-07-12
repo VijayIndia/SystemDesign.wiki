@@ -67,5 +67,7 @@ Compression api for Microservice/DB/Kafka:<br>
 
 # Encryption Algorithm:
 
-i)AES algorithm<br>
-ii)
+Encryption algorithm|Number of Possible values|Usage
+--|--|--
+AES - 128 bit| 2^128 possible values|
+AES - 256 bit| 2^256 possible values|
