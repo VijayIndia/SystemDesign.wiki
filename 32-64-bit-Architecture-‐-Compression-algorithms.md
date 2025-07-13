@@ -61,13 +61,23 @@ Compression api for Microservice/DB/Kafka:<br>
 
 
 # Hashing Algorithm: 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is only used for file transmitted over network is received correctly.We also send Hashing value from sender size.Sample Hashing algorithms<br>
-       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)MD5<br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)SHA algorithm<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is only used for file transmitted over network is received correctly.We also send Hashing value from sender size.Also hashing algorithm will try to generate SHA-256 will generate 256 bits of 2^256 combinations.Sample Hashing algorithms<br>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)SHA -256 algorithm<br> 
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)MD5<br>
+
 
 # Encryption Algorithm:
 
-Encryption algorithm|Number of Possible values|Usage
+Input Data + Encrypted SecretKey = output Encrypted Data<br>
+SecretKey can be encrypted to 2
+
+Ex: 
+Input Data: "Hello World"
+Secret Key : "Password123@"
+Encrypted Secret Key : "a114gagtatqtwtw"
+Output Encrypted Data : "Hello World" + Encrypted Secret Key
+
+Encryption algorithm|Number of Possible value to Encrypt Secret Key|Usage
 --|--|--
-AES - 128 bit| 2^128 possible values|
-AES - 256 bit| 2^256 possible values|
+AES - 128 bit| 2^128 possible values|Its can't be cracked by Classic computers
+AES - 256 bit| 2^256 possible values|Its very difficult to find Secret Key, It can't be cracked by Quantum computers
