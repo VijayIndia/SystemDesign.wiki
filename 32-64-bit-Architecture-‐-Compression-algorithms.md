@@ -69,13 +69,14 @@ Compression api for Microservice/DB/Kafka:<br>
 # Encryption Algorithm:
 
 Input Data + Encrypted SecretKey = output Encrypted Data<br>
-SecretKey can be encrypted to 2
+SecretKey can be encrypted to 2<br>
 
-Ex: 
-Input Data: "Hello World"
-Secret Key : "Password123@"
-Encrypted Secret Key : "a114gagtatqtwtw"
-Output Encrypted Data : "Hello World" + Encrypted Secret Key
+Ex:<br> 
+Input Data: "Hello World"<br>
+Secret Key : "Password123@"<br>
+SHA-256 bit : "a114gagtatqtwtw" // This will be of 256 bit<br>
+Encrypted Secret Key : "a114gagtatqtwtw"<br>
+Output Encrypted Data : "Hello World" + Encrypted Secret Key<br>
 
 Encryption algorithm|Number of Possible value to Encrypt Secret Key|Usage
 --|--|--
