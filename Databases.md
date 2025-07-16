@@ -8,6 +8,13 @@
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)W = 1 and R = N for faster write, <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)R+W > N for Strong consistency <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios (i.e Currently its not consistent,if we give some more time to replicate,it will eventually become more consistent)<br>
+
+Consistency Level|Advantages|Disadvantages
+--|--|--|
+Strong Consistency|Highly consistent when W+R>N |Less availability as we needed to wait for old data to be consistent before we add new data
+Weak Consistency|W+R<=N , Current Read is not reading the latest value|High Availability
+Eventual Consistency|Its currently not consistent, but give some time it will replicate and become Consistent|
+
 &nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
 
 ## Database Replication:<br>
