@@ -6,7 +6,8 @@
 &nbsp;&nbsp;&nbsp;iii)Consistency - N - replicas,W - write quorum,R - read quorum , <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)R = 1 and W = N for faster reads, <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)W = 1 and R = N for faster write, <br>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)R+W > N for Strong consistency <br>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios (i.e Currently its not consistent,if we give some more time to replicate,it will eventually become more consistent)<br>
 &nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
 
 ## Database Replication:<br>
