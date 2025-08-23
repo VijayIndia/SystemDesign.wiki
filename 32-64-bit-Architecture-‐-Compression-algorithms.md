@@ -33,7 +33,7 @@ Video Encoding|Converting from MP3 to Mp4 or other formats|AV1
      &nbsp;&nbsp;&nbsp;&nbsp;i)Along with Email String contents(User message), if we send a pdf in a msg<br>
      &nbsp;&nbsp;&nbsp;&nbsp;ii)pdf will be converted to binary digits(Pdf binary digits) and send it along the original string<br> 
      &nbsp;&nbsp;&nbsp;&nbsp;iii)At receiver end , original string and binary digits are present, now it doesn't know which is string and binary and considers binary also as a string<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;iv)But the binary present is not regular binary, its pdf binary, so we can't translate directly to string <br>
+     &nbsp;&nbsp;&nbsp;&nbsp;iv)But the binary present is not regular binary, its pdf binary, As it doesn't know what kind of encoding it uses, so we can't translate directly to string <br>
      &nbsp;&nbsp;&nbsp;&nbsp;v)Pdf binary which might represent null or some other (0x111111)full characters, can't be translated directly will be mis-interpreted and receiver end will consider that pdf file as corrupted<br>
 
 **Resolution:**<br>
