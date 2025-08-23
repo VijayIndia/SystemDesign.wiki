@@ -15,5 +15,5 @@ Broker uses Truststore to Validate Clients identity <br>
 ||It uses Append-only logs mechanism|
 |Msg order is not preserved|Msg order is preserved|
 ||Producer and Consumers are Client, whereas Kafka is Server|
-|It uses Point-to-Point model|It uses Publisher-Subscriber model|
+|It uses "Point-to-Point" model, when a msg is read it will be removed from Messaging Queue|It uses "Publisher-Subscriber" model|
 
