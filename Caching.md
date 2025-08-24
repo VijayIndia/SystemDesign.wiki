@@ -13,7 +13,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Expiration policy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm
 
-
+**Note:** (Important)
+when an application is both read heavy and write heavy then it used "append-only" log. Ex: Kafka<br>
 
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
