@@ -1,6 +1,6 @@
 # Studying Components
 
-&emsp;&emsp;&emsp;i)Network - OSI Model,TCP & UDP<br>
+&emsp;&emsp;&emsp;i)[Network - OSI Model,TCP & UDP](https://github.com/VijayIndia/system-design-repo1?tab=readme-ov-file#osi-model)<br>
 &emsp;&emsp;&emsp;ii)[Basic Web Workflow](https://github.com/VijayIndia/SystemDesign/wiki/Basics)<br>
 &emsp;&emsp;&emsp;iii)[Proxy](https://github.com/VijayIndia/SystemDesign/wiki/Proxy)<br>
 &emsp;&emsp;&emsp;iv)[Database](https://github.com/VijayIndia/SystemDesign/wiki/Databases)<br>
