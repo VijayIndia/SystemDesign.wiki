@@ -5,7 +5,7 @@
 &emsp;&emsp;&emsp;iii)[Caching](https://github.com/VijayIndia/SystemDesign/wiki/Caching)<br>
 &emsp;&emsp;&emsp;iv)[Kafka](https://github.com/VijayIndia/SystemDesign/wiki/Kafka) - Message Brokers,Message Queues,<br>
 &emsp;&emsp;&emsp;v)MicroService Architecture - API Gateway<br>
-&emsp;&emsp;&emsp;vi)REST api - grpc,graphQL<br>
+&emsp;&emsp;&emsp;vi)[REST api](https://github.com/VijayIndia/SystemDesign/wiki/Communication-Protocols)<br>
 &emsp;&emsp;&emsp;vii)Distributed System <br>
 &emsp;&emsp;&emsp;viii)Network - Load balancing,OSI Model,TCP & UDP<br>
 
