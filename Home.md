@@ -12,6 +12,7 @@
 &emsp;&emsp;&emsp;x)Security <br>
 &emsp;&emsp;&emsp;xi)[Scaling](https://github.com/VijayIndia/SystemDesign/wiki/Scaling) - Deployment,Load balancing<br>
 
+# Whitepaper :
 
 How to choose a Whitepaper for reading to understand System Design:<br>
 
