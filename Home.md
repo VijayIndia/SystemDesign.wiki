@@ -1,6 +1,6 @@
 # Studying Components
 
-i)Database<br>
+i)[Database](https://github.com/VijayIndia/SystemDesign/wiki/Databases)<br>
  &emsp;a)Types of Databases<br>
  &emsp;b)Database Replication<br>
  &emsp;c)Sql Database - ACID principles,Normalization form,Transaction principles,Sharding<br>
