@@ -8,8 +8,8 @@
 &emsp;&emsp;&emsp;vi)[Kafka](https://github.com/VijayIndia/SystemDesign/wiki/Kafka) - Message Brokers,Message Queues,<br>
 &emsp;&emsp;&emsp;vii)MicroService Architecture - API Gateway<br>
 &emsp;&emsp;&emsp;viii)[REST api](https://github.com/VijayIndia/SystemDesign/wiki/API-Design)<br>
-&emsp;&emsp;&emsp;ix)Distributed System <br>
-&emsp;&emsp;&emsp;x)Security <br>
+&emsp;&emsp;&emsp;ix)[Distributed System Principles](https://github.com/VijayIndia/SystemDesign/wiki/Distributed-System-Principles) <br>
+&emsp;&emsp;&emsp;x)[Security](https://github.com/VijayIndia/SystemDesign/wiki/Security)<br>
 &emsp;&emsp;&emsp;xi)[Scaling](https://github.com/VijayIndia/SystemDesign/wiki/Scaling) - Deployment,Load balancing<br>
 
 # Whitepaper :
