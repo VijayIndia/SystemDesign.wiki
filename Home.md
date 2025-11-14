@@ -6,10 +6,7 @@ i)Database<br>
  &emsp;c)Sql Database - ACID principles,Normalization form,Transaction principles,Sharding<br>
  &emsp;d)NoSql Database - <br>
  &emsp;e)Choosing Right Database<br>
-iii)Caching<br>
-&emsp;a)Types of Caches<br>
-&emsp;b)Latency for different types of Cache<br>
-&emsp;c)Choosing correct type of Cache<br>
+ii)[Caching](https://github.com/VijayIndia/SystemDesign/wiki/Caching)<br>
 iv)Kafka - Message Brokers,Message Queues,<br>
 v)MicroService Architecture - API Gateway<br>
 vi)REST api - grpc,graphQL<br>
