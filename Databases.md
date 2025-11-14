@@ -91,6 +91,14 @@ We maintain an Orchestrator and that orchestrator will take care of ()
 ## Reference :
 https://newsletter.systemdesign.one/p/saga-design-pattern
 
+# Patterns used in Transactions :
+i)SAGA pattern<br>
+
+# Rollbacks:
+
+i)Semantic Rollback<br>
+ii)Syntatic Rollback<br>
+
 # Q & A:
 
 2)How to avoid failover and redundancy in Database:<br>
