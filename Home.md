@@ -1,17 +1,13 @@
 # Studying Components
 
-i)[Database](https://github.com/VijayIndia/SystemDesign/wiki/Databases)<br>
- &emsp;a)Types of Databases<br>
- &emsp;b)Database Replication<br>
- &emsp;c)Sql Database - ACID principles,Normalization form,Transaction principles,Sharding<br>
- &emsp;d)NoSql Database - <br>
- &emsp;e)Choosing Right Database<br>
-ii)[Caching](https://github.com/VijayIndia/SystemDesign/wiki/Caching)<br>
-iv)Kafka - Message Brokers,Message Queues,<br>
-v)MicroService Architecture - API Gateway<br>
-vi)REST api - grpc,graphQL<br>
-vii)Distributed System <br>
-viii)Network - Load balancing,OSI Model,TCP & UDP<br>
+&emsp;&emsp;&emsp;i)[Proxy](https://github.com/VijayIndia/SystemDesign/wiki/Proxy)<br>
+&emsp;&emsp;&emsp;ii)[Database](https://github.com/VijayIndia/SystemDesign/wiki/Databases)<br>
+&emsp;&emsp;&emsp;iii)[Caching](https://github.com/VijayIndia/SystemDesign/wiki/Caching)<br>
+&emsp;&emsp;&emsp;iv)[Kafka](https://github.com/VijayIndia/SystemDesign/wiki/Kafka) - Message Brokers,Message Queues,<br>
+&emsp;&emsp;&emsp;v)MicroService Architecture - API Gateway<br>
+&emsp;&emsp;&emsp;vi)REST api - grpc,graphQL<br>
+&emsp;&emsp;&emsp;vii)Distributed System <br>
+&emsp;&emsp;&emsp;viii)Network - Load balancing,OSI Model,TCP & UDP<br>
 
 
 How to choose a Whitepaper for reading to understand System Design:<br>
