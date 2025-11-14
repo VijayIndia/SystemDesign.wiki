@@ -8,6 +8,9 @@
 &emsp;&emsp;&emsp;vi)[REST api](https://github.com/VijayIndia/SystemDesign/wiki/Communication-Protocols)<br>
 &emsp;&emsp;&emsp;vii)Distributed System <br>
 &emsp;&emsp;&emsp;viii)Network - Load balancing,OSI Model,TCP & UDP<br>
+&emsp;&emsp;&emsp;ix)Security <br>
+&emsp;&emsp;&emsp;x)[Scaling](https://github.com/VijayIndia/SystemDesign/wiki/Scaling) - Deployment,<br>
+&emsp;&emsp;&emsp;xi)
 
 
 How to choose a Whitepaper for reading to understand System Design:<br>
