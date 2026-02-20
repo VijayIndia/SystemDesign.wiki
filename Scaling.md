@@ -12,9 +12,6 @@
 i)Thundering Herd Problem - Too many requests which are sent for retry are awakend at the same time.To avoid this problem we use Exponential backoff algorithm , so every request sent for retry will be invoked at a different interval.<br>
 ii)
 
-# Best Practices :
-
-ii) Needed to do Capacity calculation for QPS, peak QPS, storage, cache, number of server <br>
 
 # Q & A:
 
