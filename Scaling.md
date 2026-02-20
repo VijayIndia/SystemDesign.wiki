@@ -15,8 +15,6 @@ ii)
 
 # Q & A:
 
-1)How to avoid failover and redundancy in Webserver:
-      i)Have multiple webservers
 6)Diff between Web server and application server <br>
 7)Design Load balancer for Stateful application<br>
 
