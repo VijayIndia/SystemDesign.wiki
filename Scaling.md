@@ -1,11 +1,3 @@
-# Scaling Types:<br>
-
-Data|Horizontal Scaling|Vertical Scaling|Hybrid Scaling(Diagonal Scaling)
----|---|---|--
-Traffic type| High|Low|--
-When traffic increases| Increasing pods count<br>| Increasing Hardware resources<br>|Increasing both Pods count and Hardware resources
-Disadvantages||i)Hardware capacity is limited<br>ii)Doesn't support failover and redundancy(duplicates)<br>||
-
 # Load Balancer:<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)User calls GeoDNS(DNS),it will provide the nearest Public IP address of Load balancer directly.<br> 
@@ -14,18 +6,6 @@ Disadvantages||i)Hardware capacity is limited<br>ii)Doesn't support failover and
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Webserver needed to be added and removed from that Webserver pool<br>
 
 <img src=https://github.com/user-attachments/assets/35f97fb4-c3a0-4705-9345-39049043d468 width="1000" height="500">
-
-# Deployment Types:
-
-Deployment Types|Usage
---|--
-Blue-green Deployment | Have 2 different envs,<br> &nbsp;&nbsp;&nbsp;i)Blue env is stable,<br> &nbsp;&nbsp;&nbsp;ii)Green env is new version to be deployed<br> Blue and Green env will have equal number of pods, when green is succesfull we will have 100% traffic switch<br>
-Canary Deployment | Gradual deployment 5->10->15->..->100
-
-
-**Availability:**
-
-i)'Erlang' language uses Hot loads (similar to Intellij Hot-swaps),where when a code change is done,we don't require any restart<br>
 
 # Retry Mechanism:
 
