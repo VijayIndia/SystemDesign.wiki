@@ -42,6 +42,8 @@ Synchronous | Primary waits until replicas confirm the write | Guaranteed durabi
 Asynchronous | Primary confirms immediately, replicas catch up later | Fast writes, but risk of data loss if primary fails
 Semi-synchronous | Primary waits for one replica, others catch up async | Middle ground
 
+**Asynchronous write** is most preferred way to write<br>
+
 ## Database Scaling : 
 
 Horizontal Scaling | Vertical Scaling
