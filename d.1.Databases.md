@@ -36,6 +36,12 @@ They can be of 2 types od Database replicas<br>
 &nbsp;&nbsp;&nbsp;i)same-region - This is cost-effective and mostly used<br>
 &nbsp;&nbsp;&nbsp;ii)cross-region - This will be helpful, if the entire Datacenter goes down.This is mostly for DR<br>
 
+Replication Type | How It Works | Trade-off
+-- | -- | --
+Synchronous | Primary waits until replicas confirm the write | Guaranteed durability, but higher latency
+Asynchronous | Primary confirms immediately, replicas catch up later | Fast writes, but risk of data loss if primary fails
+Semi-synchronous | Primary waits for one replica, others catch up async | Middle ground
+
 ## Database Scaling : 
 
 Horizontal Scaling | Vertical Scaling
