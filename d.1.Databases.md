@@ -8,6 +8,7 @@
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b)W = 1 and R = N for faster write, <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c)R+W > N for Strong consistency <br>
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios (i.e Currently its not consistent,if we give some more time to replicate,it will eventually become more consistent)<br>
+&nbsp;&nbsp;&nbsp;iv)Database Indexing<br>
 
 Consistency Level|Advantages|Disadvantages
 --|--|--|
@@ -44,6 +45,18 @@ Its comparitively cheaper<br>|Its expensive<br>
 All shards contain same schema, but actual data is unique to that shard<br>|Schema and data is present only in 1 place<br>
 Consistent Hashing is used to fetch record from correct shard<br>|Data is stored in a different place<br>
 Lot of disadvantages with shard due to which hashing to use like <br> i)Resharding data - Too much data in same shard<br>ii)Celebrity problem - Same users data is too much<br>|
+
+# Database Indexing : 
+Without indexes, every query scans the entire table.With Indexing With a million rows you're down to about 20 comparisons(2 ^ 20 => 1 million)
+
+&nbsp;&nbsp;&nbsp;Primary Index - Primary key<br>
+&nbsp;&nbsp;&nbsp;Secondary Index - Frequently queried columns<br>
+&nbsp;&nbsp;&nbsp;Composite Index - Multiple Frequently queried columns<br>
+&nbsp;&nbsp;&nbsp;Unique index    - no two rows can have the same value
+
+&nbsp;&nbsp;&nbsp;Columns which are frequently queried such as Where clause,Join condition,Order by, distinct values<br>
+&nbsp;&nbsp;&nbsp;Indexes speeds read whereas slow down writes<br>
+&nbsp;&nbsp;&nbsp;Read-heavy -> Indexes heavily vs Write-heavy -> Index only necessary<br> 
 
 # Nosql DB:
 
