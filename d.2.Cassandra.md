@@ -1,3 +1,7 @@
+# Cassandra:
+
+Cassandra stores data in Memtable(in-memory) and WriteAheadLog(Disk), eventhough WriteAheadLog is a disk write , its still faster as we Sequentially write to disk
+
 # Create:
 i)Using Prepared Statement "insert into table values using timestamp" feature which will make sure that only new records are inserted in cassandra table<br>
 ii)Cassandra Tables When Read ops/s and Write ops/s are dependent on Cluster size and CPU. If Write is higher and CPU is throttling then Read operation might be affected.<br>
