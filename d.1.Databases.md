@@ -63,8 +63,11 @@ Without indexes, every query scans the entire table.With Indexing With a million
 &nbsp;&nbsp;&nbsp;Unique index    - no two rows can have the same value
 
 &nbsp;&nbsp;&nbsp;Columns which are frequently queried such as Where clause,Join condition,Order by, distinct values<br>
-&nbsp;&nbsp;&nbsp;Indexes speeds read whereas slow down writes<br>
-&nbsp;&nbsp;&nbsp;Read-heavy -> Indexes heavily vs Write-heavy -> Index only necessary<br> 
+TradeOffs:<br>
+ |Advantage|Disadvantage|
+ |--|--|
+ |&nbsp;&nbsp;&nbsp;Indexes speeds read| whereas slow down writes|
+ |&nbsp;&nbsp;&nbsp;Read-heavy -> Indexes heavily | Write-heavy -> Index only necessary<br> 
 
 # Nosql DB:
 
