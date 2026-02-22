@@ -33,7 +33,7 @@ when an application is both read heavy and write heavy then it used "append-only
 
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
-Cache Aside strategy |Read-heavy|Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
+Cache Aside strategy (Most common pattern) |Read-heavy|Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
 Write through cache ||
 read-through cache ||Read from cache, if not present read from DB and update cache |
 write-through cache ||Write to both cache and DB
