@@ -18,16 +18,15 @@
 
 # Factors to decide the Caching Strategy:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Read access patterns.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)frequency of data changing,<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Read access patterns (Read:Write)>10:1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)frequency of data changing<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)data type and size<br>
 
 # What all things to be decided when adding a cache: 
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Cache Strategy<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Expiration policy<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Cache Invalidation strategy<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Eviction policy - When cache is full, how to overwrite the existing data<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Cache Invalidation strategy/Expiration policy<br> 
 
 **Note:** (Important)
 when an application is both read heavy and write heavy then it used "append-only" log. Ex: Kafka<br>
@@ -61,6 +60,12 @@ Version-based keys ||
 ## Considerations for Cache:
 
 &nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
+
+# Overall:
+
+|Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cons|
+|----|---|---|--|--|
+|Most commonly used|Cache Aside Strategy | LRU | TTL based Expiration ||
 
 # Memcache :
    &nbsp;&nbsp;&nbsp;i)When we are updating some entry in DB,we don't update that in Cache instead we delete that entry in cache because deletes are idempotent<br>
