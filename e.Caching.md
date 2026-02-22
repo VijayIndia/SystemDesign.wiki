@@ -8,6 +8,7 @@
 | L2 Cache           |             ~4 ns |
 | L3 Cache           |             ~10 ns |
 | RAM                |            ~100 ns |
+| Caching - RAM+ Network call | ~100 ns + network call (~500 us) -> ~500us |
 | SSD Random Read    |             ~150 us (150,000 ns) |
 | HDD Random Read    |            ~10 ms (10,000,000 ns) |
 | Network Round Trip (same DC)  |  ~500 us |
