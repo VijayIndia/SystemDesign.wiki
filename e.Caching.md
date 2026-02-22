@@ -26,7 +26,7 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Cache Strategy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Expiration policy<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data Ex:LRU,Least frequently used algorithm
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data<br> 
 
 **Note:** (Important)
 when an application is both read heavy and write heavy then it used "append-only" log. Ex: Kafka<br>
@@ -39,6 +39,17 @@ read-through cache ||Read from cache, if not present read from DB and update cac
 write-through cache ||Write to both cache and DB
 write-around cache ||Writes only to DB, reads will update cache only if it happens|
 write-back cache ||Writes to cache first, asynchronously update to DB|
+
+# Cache Eviction:
+
+Policy | How It Works | Best For
+-- | -- | --
+RU (Least Recently Used)(Most Commonly used)| Remove the item accessed longest ago | General purpose, most common
+LFU (Least Frequently Used) | Remove the item accessed fewest times | Data with stable popularity patterns
+FIFO (First In First Out) | Remove the oldest item | Simple, deterministic behavior
+TTL (Time To Live) | Remove items after a set time | Data that has a natural expiration
+
+
 
 ## Considerations for Cache:
 
