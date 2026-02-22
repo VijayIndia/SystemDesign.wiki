@@ -8,6 +8,16 @@ It stores msg in memory and serves asynchronous communication<br>
 &nbsp;&nbsp;&nbsp;iii)Replay Msg<br>
 &nbsp;&nbsp;&nbsp;iv)Msg wont be deleted until Retention<br>
 
+# Message Delivery Gurantees:
+
+Guarantee | What It Means | Trade-off
+-- | -- | --
+At-most-once | Message might be lost, but never duplicated | Fastest, simplest
+At-least-once | Message will arrive, possibly multiple times | Requires idempotent consumers
+Exactly-once | Message delivered exactly once | Complex to implement correctly
+
+
+
 # Security :
  
 It uses mTlS (Mutual TLS) which is a two-way authentication.<br> 
