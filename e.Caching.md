@@ -26,7 +26,8 @@
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Cache Strategy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Expiration policy<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Eviction policy - When cache is full, how to overwrite the existing data<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Cache Invalidation strategy<br> 
 
 **Note:** (Important)
 when an application is both read heavy and write heavy then it used "append-only" log. Ex: Kafka<br>
@@ -49,7 +50,13 @@ LFU (Least Frequently Used) | Remove the item accessed fewest times | Data with 
 FIFO (First In First Out) | Remove the oldest item | Simple, deterministic behavior
 TTL (Time To Live) | Remove items after a set time | Data that has a natural expiration
 
+# Cache Invalidation : 
 
+Policy|How it Works| Best for
+--|--|--
+TTL-based Expiration |Time-to-live automatically expires after a specified time|Simplest,Each entry has 
+Event-based Expiration |When data changes in DB, you explicitly delete or update Cache entry|Where Consistency is required with lesser changes/writes
+Version-based keys ||
 
 ## Considerations for Cache:
 
