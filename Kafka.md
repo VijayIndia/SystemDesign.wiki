@@ -6,6 +6,7 @@ It stores msg in memory and serves asynchronous communication<br>
 &nbsp;&nbsp;&nbsp;i)Pub/sub - Single Topic can be consumed by Multiple consumers,Order within Partition is maintained<br>
 &nbsp;&nbsp;&nbsp;ii)Durable Storage - It writes to Disk (Persistence Storage) <br>
 &nbsp;&nbsp;&nbsp;iii)Replay Msg<br>
+&nbsp;&nbsp;&nbsp;iv)Msg wont be deleted until Retention<br>
 
 # Security :
  
