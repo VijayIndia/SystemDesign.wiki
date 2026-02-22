@@ -22,3 +22,4 @@ RabbitMQ | Kafka |
 |10k msg/sec per broker|1 million msg/sec per broker high throughput|
 |Low Latency|Very Low Latency|
 |Push based(Broker pushes),so consumer will be overwhelmed and crashes | Pull based(Consumer Pulls) , so consumer wont be overhelmed|
+|They use Round robin for msg delivery + Fanout Exchange|This is via consumerGroups|
