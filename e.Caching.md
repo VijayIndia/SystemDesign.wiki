@@ -1,6 +1,20 @@
 # When is Caching required:
  When data is read frequently but not modified frequently.
 
+# Speed factor: 
+|Storage Type      |              Access Time |
+------------------|--------------------------------
+| L1 Cache           |             ~1 ns |
+| L2 Cache           |             ~4 ns |
+| L3 Cache           |             ~10 ns |
+| RAM                |            ~100 ns |
+| SSD Random Read    |             ~150 us (150,000 ns) |
+| HDD Random Read    |            ~10 ms (10,000,000 ns) |
+| Network Round Trip (same DC)  |  ~500 us |
+| Network Round Trip (cross DC) |  ~50-150 ms |
+| Database Query (simple)       |  ~1-10 ms |
+| Database Query (complex)      |  ~100-1000 ms |
+
 # Factors to decide the Caching Strategy:
 
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)data type,<br> 
