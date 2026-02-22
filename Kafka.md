@@ -17,3 +17,8 @@ Broker uses Truststore to Validate Clients identity <br>
 ||Producer and Consumers are Client, whereas Kafka is Server|
 |It uses "Point-to-Point" model, when a msg is read it will be removed from Messaging Queue|It uses "Publisher-Subscriber" model|
 
+RabbitMQ | Kafka |
+--|---|
+|10k msg/sec per broker|1 million msg/sec per broker high throughput|
+|Low Latency|Very Low Latency|
+|Push based(Broker pushes),so consumer will be overwhelmed and crashes | Pull based(Consumer Pulls) , so consumer wont be overhelmed|
