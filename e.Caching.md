@@ -27,6 +27,7 @@
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i)Cache Strategy<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)Eviction policy - When cache is full, how to overwrite the existing data<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iii)Cache Invalidation strategy/Expiration policy<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Cache Stampede<br>
 
 **Note:** (Important)
 when an application is both read heavy and write heavy then it used "append-only" log. Ex: Kafka<br>
@@ -57,15 +58,24 @@ TTL-based Expiration |Time-to-live automatically expires after a specified time|
 Event-based Expiration |When data changes in DB, you explicitly delete or update Cache entry|Where Consistency is required with lesser changes/writes
 Version-based keys ||
 
+# Cache Stampede :
+
+When popular Cache Entry expires, millions of requests simulataneously hit the database to refresh it
+|Approach|pros|cons
+|---|---|---|
+|Lock the Cache Entry while refreshing it|||
+|Add Jitters to TTLs|||
+|Proactively refresh entries before they expire|||
+
 ## Considerations for Cache:
 
 &nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
 
 # Overall:
 
-|Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cons|
-|----|---|---|--|--|
-|Most commonly used|Cache Aside Strategy | LRU | TTL based Expiration ||
+|Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cache Stampede|Cons|
+|----|---|---|--|--|--|
+|Most commonly used|Cache Aside Strategy | LRU | TTL based Expiration |Proactively refresh entries before they expire|
 
 # Memcache :
    &nbsp;&nbsp;&nbsp;i)When we are updating some entry in DB,we don't update that in Cache instead we delete that entry in cache because deletes are idempotent<br>
