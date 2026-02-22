@@ -44,7 +44,7 @@ write-back cache ||Writes to cache first, asynchronously update to DB|
 
 Policy | How It Works | Best For
 -- | -- | --
-RU (Least Recently Used)(Most Commonly used)| Remove the item accessed longest ago | General purpose, most common
+LRU (Least Recently Used)(Most Commonly used)| Remove the item accessed longest ago | General purpose, most common
 LFU (Least Frequently Used) | Remove the item accessed fewest times | Data with stable popularity patterns
 FIFO (First In First Out) | Remove the oldest item | Simple, deterministic behavior
 TTL (Time To Live) | Remove items after a set time | Data that has a natural expiration
