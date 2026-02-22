@@ -13,7 +13,7 @@ It stores msg in memory and serves asynchronous communication<br>
 Guarantee | What It Means | Trade-off
 -- | -- | --
 At-most-once | Message might be lost, but never duplicated | Fastest, simplest
-At-least-once | Message will arrive, possibly multiple times | Requires idempotent consumers
+At-least-once (Most commonly used) | Message will arrive, possibly multiple times | Requires idempotent consumers
 Exactly-once | Message delivered exactly once | Complex to implement correctly
 
 
