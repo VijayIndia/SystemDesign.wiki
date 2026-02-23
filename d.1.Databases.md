@@ -88,6 +88,10 @@ i)Its not suitable for highly scalable and key-value lookups<br>
 |B-tree|for every indexed column , we will have a seperate B-tree|
 |Full table scan|For non-indexed column,we do every row ,full table scan|
 
+## Mysql:
+
+i)Reads are faster in Mysql than PostgreSql, so Mysql is best suited for Read heavy app with ACID transactions with Read replicas and simple queries<br>
+
 # Nosql DB:
 
  They classify into 4 types<br> 
