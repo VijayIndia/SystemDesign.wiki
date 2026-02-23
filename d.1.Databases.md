@@ -74,6 +74,13 @@ TradeOffs:<br>
 
 ## PostgresSql:
 
+i)Full ACID Compliance<br>
+ii)MVCC (Multi Version Concurrency Control) - No lock while reading table
+iii)Native support to Json<br>
+
+Disadvantage:<br>
+i)Its not suitable for highly scalable and key-value lookups<br>
+
 |Indexing|Usage|
 |--|--|
 |GIN index|Full text search and array containment|
