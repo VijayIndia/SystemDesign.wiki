@@ -78,7 +78,8 @@ TradeOffs:<br>
 |--|--|
 |GIN index|Full text search and array containment|
 |GIST index|Geometric search, when you care about subset of rows|
-|B-tree|For Regular search|
+|B-tree|for every indexed column , we will have a seperate B-tree|
+|Full table scan|For non-indexed column,we do every row ,full table scan|
 
 # Nosql DB:
 
