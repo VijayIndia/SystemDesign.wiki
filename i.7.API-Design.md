@@ -86,6 +86,7 @@ is Session Required ?|i)Session is required<br> ii)Load balancer maintains stick
 Advantage|Same request goes to same machine, so authentication is faster|Authentication requires a network call<br>As we can auto-scale easily ,we can have reduced latency<br>
 Disadvantage|i)Can't scale as needed<br>ii)Overhead on Load balancer as LB maintains mapping between User vs which Web-server is handling that<br>|Can be auto-scaled based on need<br>
 Can be converted to other format | Session can be moved to a distributed Persistent Layer(cache/DB)<br>Stateful can be converted to Stateless by retrieving the session from persistent layer<br>| - 
+Avoid Duplicates||Client Sends some unique-id for every request,we store that uniqueid in app data layer,if that unique-id is already present then we ignore that |
 
 # Best Practices:
 i)Memory has faster retrieval than Disk retrieval<br>
