@@ -118,8 +118,8 @@ Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j
 |--|--|
 |It uses B tree|It uses B tree|
 |It stores as Tables|It stores as Tables|
-|Read Throughput is slow|Known for High Read throughput because in next lines<br>|
-|It locks the entire table while reading|It only locks the current document while reading|
+|Read Throughput is slow|Known for High Read throughput (Refer below points)<br>|
+|It locks the entire table while reading(In Mysql but Not in Postgres)|It only locks the current document while reading|
 |Joins Different tables|It refers only 1 document|
 |Single node reads -> |More Shards means high Throughput|
 ||Frequently accessed documents are stored in cache|
