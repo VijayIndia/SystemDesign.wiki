@@ -10,11 +10,14 @@
           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Eventual Consistency is preferred for general scenarios (i.e Currently its not consistent,if we give some more time to replicate,it will eventually become more consistent)<br>
 &nbsp;&nbsp;&nbsp;iv)Database Indexing<br>
 
-Consistency Level|Advantages|Disadvantages
---|--|--|
-Strong Consistency|Highly consistent when W+R>N |Less availability as we needed to wait for old data to be consistent before we add new data
-Weak Consistency|W+R<=N , Current Read is not reading the latest value|High Availability
-Eventual Consistency|Its currently not consistent, but give some time it will replicate and become Consistent|
+Consistency Level|Requirements | What it means|Example
+--|--|--|--|
+Strong Consistency|Highly consistent when W+R>N |Advantage: Every read sees the latest write <br>Disadvantage : Less availability as we needed to wait for old data to be consistent before we add new data<br>|Bank balance: you must see your deposit immediately
+Eventual Consistency||Advantages:Its currently not consistent, but give some time it will replicate and become Consistent<br>Disadvantage:Reads eventually return the latest write (delay is bounded but not zero)<br>||
+Causal Consistency||Operations that are causally related are seen in order|If I reply to your comment, everyone sees your comment before my reply
+Weak Consistency|W+R<=N , Current Read is not reading the latest value||High Availability
+Read Your Writes||A user always sees their own writes | After updating my profile, I see the change immediately 
+
 
 &nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
 
@@ -90,6 +93,15 @@ Ex:Redis,Memcache|Ex:Couch DB,Mongo DB|Ex: Apache Cassandra, HBase<br>|Ex: Neo4j
      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;iv)Store massive amount of data<br>
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;v)Needed only to serialize and deserialize data (JSON, XML, YAML, etc.)<br>
 
+|RDBMS|Mongo DB|
+|--|--|
+|It uses B tree|It uses B tree|
+|It stores as Tables|It stores as Tables|
+|Read Throughput is slow|Known for High Read throughput because in next lines<br>|
+|It locks the entire table while reading|It only locks the current document while reading|
+|Joins Different tables|It refers only 1 document|
+|Single node reads -> |More Shards means high Throughput|
+||Frequently accessed documents are stored in cache|
 
 # SAGA pattern :
 
