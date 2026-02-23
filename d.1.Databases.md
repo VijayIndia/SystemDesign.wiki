@@ -91,6 +91,7 @@ i)Its not suitable for highly scalable and key-value lookups<br>
 ## Mysql:
 
 i)Reads are faster in Mysql than PostgreSql, so Mysql is best suited for Read heavy app with ACID transactions with Read replicas and simple queries<br>
+ii)We can store and retrieve json , but we can't search json columns and no index on json columns<br>
 
 # Nosql DB:
 
