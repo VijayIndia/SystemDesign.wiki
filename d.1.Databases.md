@@ -72,6 +72,14 @@ TradeOffs:<br>
  |&nbsp;&nbsp;&nbsp;Indexes speeds read| whereas slow down writes|
  |&nbsp;&nbsp;&nbsp;Read-heavy -> Indexes heavily | Write-heavy -> Index only necessary<br> 
 
+## PostgresSql:
+
+|Indexing|Usage|
+|--|--|
+|GIN index|Full text search and array containment|
+|GIST index|Geometric search, when you care about subset of rows|
+|B-tree|For Regular search|
+
 # Nosql DB:
 
  They classify into 4 types<br> 
