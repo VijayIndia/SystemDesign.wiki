@@ -40,3 +40,5 @@ RabbitMQ | Kafka |
 |Low Latency|Very Low Latency|
 |Push based(Broker pushes),so consumer will be overwhelmed and crashes | Pull based(Consumer Pulls) , so consumer wont be overhelmed|
 |They use Round robin for msg delivery + Fanout Exchange|This is via consumerGroups|
+|Msg deleted after consumption|Msg read as distributed log and it gets deleted as it ages|
+|With Userdefined config in exchanges and bindings,<br>Ex:<br> 1. Declare the Exchange → type, name, durability<br>2. Declare the Queues      → billing_queue, shipping_queue<br>3. Create Bindings → which queue listens to which routing key<br><br>you can route messages based on patterns, headers, or topics. <br>Ex:Need to send order messages to both the billing queue and the shipping queue||
