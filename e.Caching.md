@@ -70,8 +70,8 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 
 ## Considerations for Cache:
 
-&nbsp;&nbsp;&nbsp;iii)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
-
+&nbsp;&nbsp;&nbsp;i)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
+&nbsp;&nbsp;&nbsp;ii)When we are updating some entry in DB,we don't update that in Cache instead we delete that entry in cache because deletes are idempotent<br>
 # Overall:
 
 |Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cache Stampede|Cons|
@@ -79,13 +79,23 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 |Most commonly used|Cache Aside Strategy | LRU | TTL based Expiration |Proactively refresh entries before they expire|
 
 # Memcache :
-   &nbsp;&nbsp;&nbsp;i)When we are updating some entry in DB,we don't update that in Cache instead we delete that entry in cache because deletes are idempotent<br>
+
    &nbsp;&nbsp;&nbsp;ii)its an in-memory hashtable running only on a single server, how distribution is achieved is by<br>
    &nbsp;&nbsp;&nbsp;iii)It slightly exposes slight stale(Out-of-date) data in exchange to prevent excessive workloads in backend storage systems<br>
    &nbsp;&nbsp;&nbsp;iv)They needed to choose between Latency of fetching cache data vs Load imposed due to cache miss<br>
    &nbsp;&nbsp;&nbsp;v)all-to-all communication pattern<br>
    &nbsp;&nbsp;&nbsp;vi)Parallel request & batching - 24 key requests and it internally uses DAG(Directed Acyclic Graph)<br>
    &nbsp;&nbsp;&nbsp;vii)Its stateless<br>
+
+Memcache | Redis
+--|--
+Fastest Read|Comparitively Slower Read
+Multi-threaded Read/Write|Single Threaded Read/Write
+No Persistence|Persist Data using append Only log
+Data is In-memory, so data restart or crash means all data is lost| Durable , as Data is persisted 
+Only single server|Data is replicated and horizontal Scaling 
+Cache Stampede is possible during restart or Crash | Cache Stampede can be avoided as Persisted 
+Only Caching|It supports Sorted sets(Top k leaderboard),sets,Hashing(without DeSerialization we can update a json in O(1)),streams
 
 ## Q & A:
 4)How Memcache keeps data consistent across multiple cache servers ?<br>
