@@ -35,8 +35,8 @@ when an application is both read heavy and write heavy then it used "append-only
 
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
-Cache Aside strategy (Most common pattern) |Read-heavy|i)Checks cache first, if data is present then we return data from cache or else will fetch from DB and updates cache and then returns data<br>ii)Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
-read-through cache ||Read from cache, if not present read from DB and update cache |
+Cache Aside strategy (Most common pattern) |Read-heavy|i)Checks cache first, if data is present then we return data from cache or else will fetch from DB and updates cache and then returns data(Updating cache is done by App)<br>ii)Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
+read-through cache ||Read from cache, if not present read from DB and update cache (Updating cache is done by Cache itself)<br>|
 write-through cache ||Write to both cache and DB|high latency as we needed to wait for writing to both cache and DB
 write-around cache ||Writes only to DB, reads will update cache only if it happens|
 write-back cache ||Writes to cache first, asynchronously update to DB|
