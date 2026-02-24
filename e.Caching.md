@@ -96,6 +96,7 @@ Data is In-memory, so data restart or crash means all data is lost| Durable , as
 Only single server|Data is replicated and horizontal Scaling 
 Cache Stampede is possible during restart or Crash | Cache Stampede can be avoided as Persisted 
 Only Caching|It supports Sorted sets(Top k leaderboard),sets,Hashing(without DeSerialization we can update a json in O(1)),streams
+Which node contains data is choosen on Client side as each Server node is not aware of other server node |Which node contains data is choosen on Server side, because it wants everything to be on Server side<br>
 
 ## Q & A:
 4)How Memcache keeps data consistent across multiple cache servers ?<br>
