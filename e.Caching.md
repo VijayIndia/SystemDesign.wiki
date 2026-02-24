@@ -64,9 +64,9 @@ Version-based keys ||
 When popular Cache Entry expires, millions of requests simulataneously hit the database to refresh it
 |Approach|pros|cons
 |---|---|---|
-|Lock the Cache Entry while refreshing it|||
-|Add Jitters to TTLs|||
-|Proactively refresh entries before they expire|||
+|Lock the Cache Entry while refreshing it|i)Our app will add temp entry in Cache as temp:key<br>ii) This will prevent same key from making an DB call<br>iii)Once we fetch the data from DB we will update in Cache again<br>||
+|Add Jitters to TTLs|This||
+|Proactively refresh entries before they expire|i)This is the most common way<br>||
 
 ## Considerations for Cache:
 
