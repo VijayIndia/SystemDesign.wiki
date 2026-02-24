@@ -87,13 +87,12 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 # Memcache :
 
    &nbsp;&nbsp;&nbsp;iii)It slightly exposes slight stale(Out-of-date) data in exchange to prevent excessive workloads in backend storage systems<br>
-   &nbsp;&nbsp;&nbsp;vi)Parallel request & batching - 24 key requests and it internally uses DAG(Directed Acyclic Graph)<br>
 
 Memcache | Redis
 --|--
 Fastest Read|Comparitively Slower Read
 Its an in-memory hashtable running only on a single server, whereas distribution is achieved is by running independent nodes|its an in-memory hashtable where we run with multiple distribution nodes<br>
-Multi-threaded Read/Write|Single Threaded Read/Write
+Multi-threaded Read/Write, It can batch read requests using DAG , No of iterations = No of DAG|Single Threaded Read/Write , Its sequential, No of iterations = No of Keys
 No Persistence|Persist Data using append Only log
 Data is In-memory, so data restart or crash means all data is lost| Durable , as Data is persisted 
 Only single server|Data is replicated and horizontal Scaling 
