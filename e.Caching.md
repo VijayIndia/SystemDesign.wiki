@@ -72,6 +72,8 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 
 &nbsp;&nbsp;&nbsp;i)Maintaining Data Consistency between DB and Cache is difficult when it is distributed or different regions<br>
 &nbsp;&nbsp;&nbsp;ii)When we are updating some entry in DB,we don't update that in Cache instead we delete that entry in cache because deletes are idempotent<br>
+&nbsp;&nbsp;&nbsp;iii)Cache Low Latency is inverserly proportional to Low Cache Miss, Fewer nodes means less network hops but large cache miss, whereas more nodes means more network hops so high latency<br>
+
 # Overall:
 
 |Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cache Stampede|Cons|
@@ -80,16 +82,13 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 
 # Memcache :
 
-   &nbsp;&nbsp;&nbsp;ii)its an in-memory hashtable running only on a single server, how distribution is achieved is by<br>
    &nbsp;&nbsp;&nbsp;iii)It slightly exposes slight stale(Out-of-date) data in exchange to prevent excessive workloads in backend storage systems<br>
-   &nbsp;&nbsp;&nbsp;iv)They needed to choose between Latency of fetching cache data vs Load imposed due to cache miss<br>
-   &nbsp;&nbsp;&nbsp;v)all-to-all communication pattern<br>
    &nbsp;&nbsp;&nbsp;vi)Parallel request & batching - 24 key requests and it internally uses DAG(Directed Acyclic Graph)<br>
-   &nbsp;&nbsp;&nbsp;vii)Its stateless<br>
 
 Memcache | Redis
 --|--
 Fastest Read|Comparitively Slower Read
+Its an in-memory hashtable running only on a single server, whereas distribution is achieved is by running independent nodes|its an in-memory hashtable where we run with multiple distribution nodes<br>
 Multi-threaded Read/Write|Single Threaded Read/Write
 No Persistence|Persist Data using append Only log
 Data is In-memory, so data restart or crash means all data is lost| Durable , as Data is persisted 
@@ -97,6 +96,9 @@ Only single server|Data is replicated and horizontal Scaling
 Cache Stampede is possible during restart or Crash | Cache Stampede can be avoided as Persisted 
 Only Caching|It supports Sorted sets(Top k leaderboard),sets,Hashing(without DeSerialization we can update a json in O(1)),streams
 Which node contains data is choosen on Client side as each Server node is not aware of other server node |Which node contains data is choosen on Server side, because it wants everything to be on Server side<br>
+all-to-all communication pattern , All Clients are connected to all server nodes which creates O(n^2) connections which is not optimal|Each client knows only 1 server node, so its efficient<br> 
+Memcache is stateless - No knowledge of other nodes | Redis is stateful - Persisted,Knowledge of other nodes,No replication state,No Persistent state<br>
+Its designed for Availability<br> | Its designed for Consistency<br>
 
 ## Q & A:
 4)How Memcache keeps data consistent across multiple cache servers ?<br>
