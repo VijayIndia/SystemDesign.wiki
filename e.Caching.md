@@ -35,9 +35,9 @@ when an application is both read heavy and write heavy then it used "append-only
 
 Cache strategy |Read or Write heavy|Advantage|Disadvantage
 --|--|--|--
-Cache Aside strategy (Most common pattern) |Read-heavy|Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
+Cache Aside strategy (Most common pattern) |Read-heavy|i)Checks cache first, if data is present then we return data from cache or else will fetch from DB and updates cache and then returns data<br>ii)Easy to implement|i)Data Incosistency between Cache and DB<br>ii)Extra latency due to Network round-trips<br>
 read-through cache ||Read from cache, if not present read from DB and update cache |
-write-through cache ||Write to both cache and DB
+write-through cache ||Write to both cache and DB|high latency as we needed to wait for writing to both cache and DB
 write-around cache ||Writes only to DB, reads will update cache only if it happens|
 write-back cache ||Writes to cache first, asynchronously update to DB|
 
@@ -66,6 +66,7 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 |Lock the Cache Entry while refreshing it|i)Our app will add temp entry in Cache as temp:key<br>ii) This will prevent same key from making an DB call<br>iii)Once we fetch the data from DB we will update in Cache again<br>||
 |Add Jitters to TTLs|This||
 |Proactively refresh entries before they expire|i)This is the most common way<br>||
+|Lease Token Validation|This prevents stale data|
 
 ## Considerations for Cache:
 
@@ -75,9 +76,13 @@ When popular Cache Entry expires, millions of requests simulataneously hit the d
 
 # Overall:
 
-|Used for|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cache Stampede|Cons|
-|----|---|---|--|--|--|
-|Most commonly used|Cache Aside Strategy | LRU | TTL based Expiration |Proactively refresh entries before they expire|
+|Used for|Read or Write Heavy | Cache Provider Name|Cache Strategy|Cache Eviction|Cache Expiration/Invalidation|Cache Stampede|Cons|
+|----|--|--|---|---|--|--|--|
+|Most commonly used|Both|Cache Aside Strategy | LRU | TTL based Expiration |Proactively refresh entries before they expire|Cache miss penalty, possible stale data
+|High Availability|Read Heavy|Memcache|Read Through|LRU|TTL based Expiration|Lease Tokens / Request Coalescing|Eventual consistency, stale reads possible
+|High Availability|Write Heavy|Redis / Kafka + Cache|Write Behind (Async)|LRU|TTL + Async flush to DB|Buffered writes / batching|Risk of data loss if cache crashes before flush
+|High Consistency | Read Heavy | Redis | Read Through + Write Through | LFU | Event-driven Invalidation (explicit invalidate on write) | Distributed Locks / Lease Tokens | Higher latency on reads, more complex invalidation logic
+|High Consistency|Write Heavy|Redis|Write Through / Write Behind|LFU|Event-driven Invalidation (explicit delete/update on write)|Distributed Locks (SETNX)|Higher write latency (Write Through), complexity
 
 # Memcache :
 
