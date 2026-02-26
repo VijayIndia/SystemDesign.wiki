@@ -63,7 +63,9 @@ Without indexes, every query scans the entire table.With Indexing With a million
 &nbsp;&nbsp;&nbsp;Primary Index - Primary key<br>
 &nbsp;&nbsp;&nbsp;Secondary Index - Frequently queried columns<br>
 &nbsp;&nbsp;&nbsp;Composite Index - Multiple Frequently queried columns<br>
-&nbsp;&nbsp;&nbsp;Unique index    - no two rows can have the same value
+&nbsp;&nbsp;&nbsp;Unique index    - no two rows can have the same value<br>
+&nbsp;&nbsp;&nbsp;Covering Indexes - Index contains all columns needed by query<br>
+
 
 &nbsp;&nbsp;&nbsp;Columns which are frequently queried such as Where clause,Join condition,Order by, distinct values<br>
 TradeOffs:<br>
