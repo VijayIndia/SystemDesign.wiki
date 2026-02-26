@@ -20,6 +20,12 @@ Read Your Writes||A user always sees their own writes | After updating my profil
 
 
 &nbsp;&nbsp;&nbsp;iv)Relational DB - Isolation levels - Read_Uncommited, Write_Uncommited, 
+## Database Shard vs Partitioning<br>
+
+Shard | Partitioning
+--|--
+Distributes data across multiple servers|
+Shard Strategies <br>&nbsp;&nbsp;&nbsp;i)Range Based Sharding - <br>&nbsp;&nbsp;&nbsp;ii)Hash Based Sharding - Consistent Hashing, <br>&nbsp;&nbsp;&nbsp;iii)Directory Based Sharding - <br>|
 
 ## Database Replication:<br>
 
