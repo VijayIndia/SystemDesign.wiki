@@ -28,6 +28,9 @@ Ex:<br> Python - Doc1 - TF : 3 time, pos:[3,100,200], doc length=1000,<br>&nbsp;
 &nbsp;&nbsp;&nbsp;    java  - Doc1 - TF : 3 time, pos:[3,100,200], doc length=1000,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc2 - TF : 2 time, pos:[3,80], doc length=700,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc3 - TF : 1 time, pos:[2,80], doc length=300<br>
 
 ## Query Execution:
+
+This step only finds the documents associated with that keyword <br>
+
 1. Fetch posting list for "python": [Doc42, Doc187, Doc2041]
 2. Fetch posting list for "tutorial": [Doc42, Doc88, Doc2041]
 Query: "python AND tutorial" //Intersect: [Doc42, Doc2041]
@@ -35,6 +38,10 @@ Query: "python OR java"  //Union: merge and deduplicate
 Query: "python NOT beginner" // Remove intersection from first list
 
 ## Relevance Ranking:
+
+This step scores the documents based on 
+
+Inverse Document Frequency(IDF) - How rare is this term across all documents ?<br>
 Score = TF × IDF<br>
 
 **Example:**<br>
