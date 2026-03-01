@@ -36,5 +36,12 @@
 &nbsp;&nbsp;&nbsp;iii)Histogram<br>
 &nbsp;&nbsp;&nbsp;iv)Summary - This is special , its same as Histogram but calculated at Prometheus Client and its used when we wanted accurate details<br>
 
+Histogram | Summary
+--|--
+Same logic|Same logic
+Its calculated at server side|Its calculated at client side
+Data is inaccurate | Data is accurate
+Its inaccurate because all the data is not stored in server side , instead we have buckets which maintains only count , but the actual value is not sent<br>&nbsp;&nbsp;&nbsp;<50ms - 1 (count),<br>&nbsp;&nbsp;&nbsp;>50ms and <60 ms - 5,<br>&nbsp;&nbsp;&nbsp;>60 ms and <80 ms - 3<br>Lets say the actual value is 55ms instead of considering that value we will consider as >50ms and <60ms bucket, graffana will choose a random value between those values|It calculates the exact value on client side and sends it to the server<br>
+
 
  
