@@ -27,4 +27,21 @@ ii)We also add the Frequency of that word in doc and position of that word in do
 Ex:<br> Python - Doc1 - TF : 3 time, pos:[3,100,200], doc length=1000,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc2 - TF : 2 time, pos:[3,80], doc length=700 ,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc3 - TF : 1 time, pos:[2,80], doc length=300<br>
 &nbsp;&nbsp;&nbsp;    java  - Doc1 - TF : 3 time, pos:[3,100,200], doc length=1000,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc2 - TF : 2 time, pos:[3,80], doc length=700,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Doc3 - TF : 1 time, pos:[2,80], doc length=300<br>
 
-iii)
+## Query Execution:
+1. Fetch posting list for "python": [Doc42, Doc187, Doc2041]
+2. Fetch posting list for "tutorial": [Doc42, Doc88, Doc2041]
+Query: "python AND tutorial" //Intersect: [Doc42, Doc2041]
+Query: "python OR java"  //Union: merge and deduplicate
+Query: "python NOT beginner" // Remove intersection from first list
+
+## Relevance Ranking:
+Score = TF × IDF<br>
+
+**Example:**<br>
+  &nbsp;&nbsp;&nbsp;Doc A: mentions "python" 10 times, 1000 words total<br>
+  &nbsp;&nbsp;&nbsp;Doc B: mentions "python" 5 times, 100 words total<br>
+  &nbsp;&nbsp;&nbsp;Doc B is probably more focused on Python despite fewer mentions.<br>
+
+
+
+
