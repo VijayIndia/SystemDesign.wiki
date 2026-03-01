@@ -29,3 +29,15 @@ Network cross-continent | 100-150 ms
 Database query (indexed) | 1-10 ms
 Database query (full scan) | 100+ ms
 
+### Text Only Capacity calculation : 
+
+1 Ascii character = 1 Byte 
+
+Ascii Characters count| Memory 
+--|--
+1 Thousand |1 KB
+1 Million |1 MB
+1 Billion |1 GB
+1 Trillion |1 TB
+1 Quadrillion |1 PB
+
