@@ -19,6 +19,7 @@
 
 
 ## Push gateway model:
+
        This is the secondary and its used for Shorter jobs which completes before the pull frequency . For ex if the job completes in 20 s,whereas prometheus pulls every 60 s then when prometheus is pulling the job itself wouldn't exist<br>
  &nbsp;&nbsp;&nbsp;a)
 
@@ -27,5 +28,13 @@
 &nbsp;&nbsp;&nbsp;i)Temp write in RAM(Memory) + WAL for crash prevention<br>
 &nbsp;&nbsp;&nbsp;ii)It combines the data in RAM for 2 hrs, flushes the data write to Disk as Sequential Write, but the only difference is it writes in 2 hr TSDB blocks and those 2hr blocks are merged together later and form a bigger 24hr block or so<br>
 &nbsp;&nbsp;&nbsp;iii)
+
+## PromoQL: 
+
+&nbsp;&nbsp;&nbsp;i)Counter<br>
+&nbsp;&nbsp;&nbsp;ii)Gauge<br>
+&nbsp;&nbsp;&nbsp;iii)Histogram<br>
+&nbsp;&nbsp;&nbsp;iv)Summary - This is special , its same as Histogram but calculated at Prometheus Client and its used when we wanted accurate details<br>
+
 
  
