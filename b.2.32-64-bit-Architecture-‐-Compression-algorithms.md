@@ -66,6 +66,14 @@ Compression api for Microservice/DB/Kafka:<br>
        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ii)MD5<br>
 
 
+Hash Function | Speed | Output Size | Use Case
+-- | -- | -- | --
+MurmurHash3 | Very fast | 32/128-bit | Hash tables, bloom filters
+xxHash | Fastest | 64-bit | High-throughput hashing
+MD5 | Fast | 128-bit | Checksums (not for security)
+SHA-256 | Slower | 256-bit | Security, blockchain, integrity
+CRC32 | Very fast | 32-bit | Error detection
+
 # Encryption Algorithm:
 
 Input Data + Encrypted SecretKey = output Encrypted Data<br>
