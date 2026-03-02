@@ -1,3 +1,6 @@
+[Inverted Index]()<br>
+[Consistent Hashing]()<br>
+
 # Inverted Index:
 
 ## Building Index: 
