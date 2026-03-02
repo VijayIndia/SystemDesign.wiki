@@ -41,3 +41,9 @@ Ascii Characters count| Memory
 1 Trillion |1 TB
 1 Quadrillion |1 PB
 
+Availability % | Downtime per day | Downtime per week | Downtime per month | Downtime per year
+-- | -- | -- | -- | --
+99% | 14.40 minutes | 1.68 hours | 7.31 hours | 3.65 days
+99.99% | 8.64 seconds | 1.01 minutes | 4.38 minutes | 52.60 minutes
+99.999% | 864.00 milliseconds | 6.05 seconds | 26.30 seconds | 5.26 minutes
+99.9999% | 86.40 milliseconds | 604.80 | 2.63 seconds | 31.56 seconds
