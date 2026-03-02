@@ -1,3 +1,12 @@
+# Relational vs Nosql DB Datastructure:
+
+Relational DB | Nosql DB
+--|--
+B tree | LSM tree
+Disk reading is expensive, so we needed to reduce the number of Disk reads which B tree is very good at it| Memory Write -> then flush to Sequential write to Level 0 SST Disk then its compacted(removed Tombstones,Deduplicated) -> then goes to Level 1 SST Disk -> so on
+At every level Each node utilizes the entire 4KB Disk Page, as disk read will always read the entire 4kB disk page |
+Internally uses Binary Search to search at each level |
+ 
 # Relational DB:
 
 **Database Schema :**<br>
