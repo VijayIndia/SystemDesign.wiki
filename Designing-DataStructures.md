@@ -50,5 +50,10 @@ Score = TF × IDF<br>
   &nbsp;&nbsp;&nbsp;Doc B is probably more focused on Python despite fewer mentions.<br>
 
 
+# Consistent Hashing : 
 
+Problem with Hashing is only when add/remove a server we needed to rehash it , which is called as Consistent Hashing<br>
+
+i)<br>
+ii)Virtual Nodes<br>
 
