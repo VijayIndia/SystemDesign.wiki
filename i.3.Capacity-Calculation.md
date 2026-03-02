@@ -47,3 +47,12 @@ Availability % | Downtime per day | Downtime per week | Downtime per month | Dow
 99.99% | 8.64 seconds | 1.01 minutes | 4.38 minutes | 52.60 minutes
 99.999% | 864.00 milliseconds | 6.05 seconds | 26.30 seconds | 5.26 minutes
 99.9999% | 86.40 milliseconds | 604.80 | 2.63 seconds | 31.56 seconds
+
+
+QPS | Count 
+-- | --
+QPS handled by MySQL | 1000
+QPS handled by key-value store | 10,000
+QPS handled by cache server | 100,000–1 M
+
+
