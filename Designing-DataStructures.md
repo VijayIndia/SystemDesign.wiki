@@ -2,7 +2,7 @@ Topics :<br><br>
 [1)Inverted Index](https://github.com/VijayIndia/SystemDesign/wiki/Designing-DataStructures#inverted-index)<br>
 [2)Consistent Hashing](https://github.com/VijayIndia/SystemDesign/wiki/Designing-DataStructures#consistent-hashing-)<br>
 
-# 1)Inverted Index:
+# Inverted Index:
 
 ## Building Index: 
 
@@ -54,7 +54,7 @@ Score = TF × IDF<br>
   &nbsp;&nbsp;&nbsp;Doc B is probably more focused on Python despite fewer mentions.<br>
 
 
-# 2)Consistent Hashing : 
+# Consistent Hashing: 
 
 Problem with Hashing is only when add/remove a server we needed to rehash it , which is called as Consistent Hashing<br>
 
