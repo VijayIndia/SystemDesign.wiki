@@ -1,6 +1,6 @@
 Topics :<br><br> 
 [1)Inverted Index](https://github.com/VijayIndia/SystemDesign/wiki/Designing-DataStructures#inverted-index)<br>
-[2)Consistent Hashing](https://github.com/VijayIndia/SystemDesign/wiki/Designing-DataStructures#consistent-hashing-)<br>
+[2)Consistent Hashing](https://github.com/VijayIndia/SystemDesign/wiki/Designing-DataStructures#consistent-hashing)<br>
 
 # Inverted Index:
 
